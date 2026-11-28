@@ -690,3 +690,13 @@ Entries from 2026-09-01 to 2026-10-24 were written on 2026-10-25. They follow th
 - 📈 Added development words: Entwicklung, sich weiterentwickeln, Fortschritt, letzt-
 - 📅 Revised ab + Dat (from a point in time) vs von ... bis
 - 🧩 New everyday words: Absicht, Sache, Erfolg, fürchten, spinnen, bestimmt, öfter
+
+## 2026-11-28 Main Vocab update and prefix verbs
+
+- 📈 Built the Main Vocab update with 514 new words collected since 21 November.
+- 📚 Added the verb lists: verbs without objects, verbs with Dativ and verbs with prepositions.
+- 🧩 Added prefix verbs up to C1, such as herauf, heran, dazu and weg compounds.
+- 🔎 Reviewed herauf and hinauf: towards the speaker or away from the speaker.
+- 📚 Added verb and preposition pairs such as angewiesen auf, verzichten auf and süchtig nach.
+- ✅ Checked the update: every word appears once, with full rows and three examples.
+- 🎯 Wrote the full study routine for the B1.2 class chat.
