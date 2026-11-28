@@ -1,0 +1,301 @@
+Base verb,Verb,Type,Prefix verbs (count),Meaning (EN),Synonym (DE),Antonym (DE)
+geben,angeben,Prefix,,to state; to show off,nennen,verschweigen
+geben,aufgeben,Prefix,,to give up; to post (a letter),kapitulieren,weitermachen
+geben,ausgeben,Prefix,,to spend; to issue,bezahlen,sparen
+geben,beigeben,Prefix,,to add,hinzufügen,wegnehmen
+geben,bekanntgeben,Prefix,,to announce,verkünden,verschweigen
+geben,dahingeben,Prefix,,to sacrifice,opfern,behalten
+geben,dazugeben,Prefix,,to add (to it),hinzufügen,wegnehmen
+geben,durchgeben,Prefix,,to announce (e.g. on radio),melden,zurückhalten
+geben,eingeben,Prefix,,to enter (data); to administer,tippen,löschen
+geben,ergeben,Prefix,,"to result, arise",sich ergeben,widerstehen
+geben,freigeben,Prefix,,to release,erlauben,sperren
+geben,herausgeben,Prefix,,to publish; to give change,veröffentlichen,behalten
+geben,hergeben,Prefix,,to hand over,überreichen,behalten
+geben,herumgeben,Prefix,,to pass around,weiterreichen,behalten
+geben,hingeben,Prefix,,to devote oneself,widmen,zurückhalten
+geben,mitgeben,Prefix,,to give along,beigeben,behalten
+geben,nachgeben,Prefix,,to give in,weichen,beharren
+geben,preisgeben,Prefix,,to reveal,verraten,verschweigen
+geben,sich begeben,Prefix,,"to go, proceed (formal)",gehen,zurückkehren
+geben,umgeben,Prefix,,to surround,einschließen,—
+geben,vergeben,Prefix,,to forgive; to assign,verzeihen,nachtragen
+geben,vorgeben,Prefix,,to pretend; to set (a rule),behaupten,offenlegen
+geben,weggeben,Prefix,,to give away,verschenken,behalten
+geben,weitergeben,Prefix,,to pass on,übermitteln,behalten
+geben,wiedergeben,Prefix,,to reproduce; to return,zurückgeben,behalten
+geben,zugeben,Prefix,,to admit,gestehen,leugnen
+geben,zurückgeben,Prefix,,to give back,erstatten,behalten
+geben,übergeben,Prefix,,to hand over; (sich) to vomit,aushändigen,behalten
+gehen,gehen,Base,48,"to go, to walk",laufen,kommen
+gehen,abgehen,Prefix,,to leave; to come off,sich lösen,ankommen
+gehen,angehen,Prefix,,to concern; to approach,betreffen,unberührt lassen
+gehen,aufgehen,Prefix,,to rise; to open; to work out,sich öffnen,untergehen
+gehen,auseinandergehen,Prefix,,to part; to break up,sich trennen,zusammenbleiben
+gehen,ausgehen,Prefix,,to go out; to run out,weggehen,zu Hause bleiben
+gehen,begehen,Prefix,,to commit; to walk (a route),verüben,unterlassen
+gehen,danebengehen,Prefix,,to miss; to go wrong,fehlschlagen,treffen
+gehen,darangehen,Prefix,,to set about,sich machen an,sich drücken
+gehen,davongehen,Prefix,,to walk away,weggehen,kommen
+gehen,durchgehen,Prefix,,to go through; to run away,durchlaufen,stehen bleiben
+gehen,eingehen,Prefix,,to go into; to shrink; to die (plants),hineingehen,ausgehen
+gehen,entgegengehen,Prefix,,to go towards,entgegenkommen,weggehen
+gehen,fehlgehen,Prefix,,"to go astray, to err",sich irren,richtigliegen
+gehen,fortgehen,Prefix,,to go away,weggehen,bleiben
+gehen,fremdgehen,Prefix,,to cheat (on a partner),betrügen,treu bleiben
+gehen,heimgehen,Prefix,,to go home,nach Hause gehen,ausgehen
+gehen,herabgehen,Prefix,,to go down,heruntergehen,hinaufgehen
+gehen,heraufgehen,Prefix,,to come up,hochkommen,hinuntergehen
+gehen,hereingehen,Prefix,,to go in,eintreten,hinausgehen
+gehen,herumgehen,Prefix,,to walk around; to go round,umhergehen,stehen bleiben
+gehen,hervorgehen,Prefix,,to result from,sich ergeben,—
+gehen,herübergehen,Prefix,,to come across,herüberkommen,hinübergehen
+gehen,hinabgehen,Prefix,,to go down,hinuntergehen,hinaufgehen
+gehen,hinaufgehen,Prefix,,to go up,aufsteigen,hinuntergehen
+gehen,hinausgehen,Prefix,,to go out; to exceed,rausgehen,hereinkommen
+gehen,hineingehen,Prefix,,to go in,eintreten,hinausgehen
+gehen,hingehen,Prefix,,to go there,sich begeben,wegbleiben
+gehen,hinterhergehen,Prefix,,to walk behind,nachgehen,vorausgehen
+gehen,hinuntergehen,Prefix,,to go down,absteigen,hinaufgehen
+gehen,kaputtgehen,Prefix,,"to break, to stop working",zerbrechen,heilbleiben
+gehen,losgehen,Prefix,,"to set off, begin",starten,ankommen
+gehen,mitgehen,Prefix,,to go along,begleiten,zurückbleiben
+gehen,nachgehen,Prefix,,to follow; to pursue; to be slow (clock),folgen,vorausgehen
+gehen,schiefgehen,Prefix,,to go wrong,misslingen,gelingen
+gehen,spazierengehen,Prefix,,to go for a walk,bummeln,zu Hause bleiben
+gehen,umgehen,Prefix,,to avoid (insep.); to deal with (sep.),vermeiden,konfrontieren
+gehen,untergehen,Prefix,,to sink; to set (sun),versinken,aufgehen
+gehen,vergehen,Prefix,,to pass (time); (sich) to offend,verstreichen,bestehen bleiben
+gehen,verlorengehen,Prefix,,to get lost,abhandenkommen,auftauchen
+gehen,vonstattengehen,Prefix,,"to take place, to proceed",ablaufen,ausfallen
+gehen,vorangehen,Prefix,,to go ahead,vorausgehen,folgen
+gehen,vorbeigehen,Prefix,,to pass by,passieren,stehen bleiben
+gehen,vorgehen,Prefix,,to proceed; to be fast (clock),handeln,zurückbleiben
+gehen,weggehen,Prefix,,to leave,verschwinden,bleiben
+gehen,weitergehen,Prefix,,to continue,fortschreiten,anhalten
+gehen,zugehen,Prefix,,to approach; to close; to happen,sich nähern,weggehen
+gehen,zurückgehen,Prefix,,to go back; to decline,umkehren,vorangehen
+gehen,übergehen,Prefix,,to pass over; to ignore; to switch to,auslassen,beachten
+graben,graben,Base,1,to dig,schaufeln,zuschütten
+graben,freigraben,Prefix,,to dig free,ausgraben,zuschütten
+greifen,greifen,Base,14,to grab,fassen,loslassen
+greifen,angreifen,Prefix,,to attack,attackieren,verteidigen
+greifen,aufgreifen,Prefix,,to take up; to pick up,aufnehmen,fallen lassen
+greifen,begreifen,Prefix,,"to grasp, understand",verstehen,missverstehen
+greifen,danebengreifen,Prefix,,to miss (grab wrongly),fehlgreifen,treffen
+greifen,dazwischengreifen,Prefix,,to intervene,eingreifen,zuschauen
+greifen,durchgreifen,Prefix,,to take drastic action,hart eingreifen,nachgeben
+greifen,eingreifen,Prefix,,to intervene,intervenieren,zuschauen
+greifen,ergreifen,Prefix,,"to seize; to take (action, a job)",packen,loslassen
+greifen,herausgreifen,Prefix,,to single out,auswählen,übergehen
+greifen,vergreifen,Prefix,,to lay hands on; to pick wrong,sich irren,—
+greifen,vorgreifen,Prefix,,to anticipate,vorwegnehmen,abwarten
+greifen,zugreifen,Prefix,,to seize the opportunity; to help oneself,zupacken,zögern
+greifen,zurückgreifen,Prefix,,to fall back on,verwenden,—
+greifen,übergreifen,Prefix,,to spread to,sich ausbreiten,sich begrenzen
+halten,halten,Base,38,to hold; to stop,festhalten,loslassen
+halten,abhalten,Prefix,,to hold (an event); to keep from,hindern,erlauben
+halten,anhalten,Prefix,,to stop; to continue,stoppen,weitergehen
+halten,aufhalten,Prefix,,"to hold up, delay; (sich) to stay",verzögern,beschleunigen
+halten,aufrechterhalten,Prefix,,to maintain,bewahren,aufgeben
+halten,auseinanderhalten,Prefix,,to tell apart,unterscheiden,verwechseln
+halten,aushalten,Prefix,,to endure,ertragen,aufgeben
+halten,behalten,Prefix,,to keep,bewahren,abgeben
+halten,beibehalten,Prefix,,to retain,weiterführen,ändern
+halten,bereithalten,Prefix,,to have ready,vorbereiten,wegräumen
+halten,dichthalten,Prefix,,to keep quiet,schweigen,verraten
+halten,durchhalten,Prefix,,"to hold out, persevere",ausharren,aufgeben
+halten,einhalten,Prefix,,"to keep (rules, deadlines)",befolgen,missachten
+halten,entgegenhalten,Prefix,,to hold out; to object,erwidern,zustimmen
+halten,enthalten,Prefix,,to contain,beinhalten,fehlen
+halten,erhalten,Prefix,,to receive; to maintain,bekommen,verlieren
+halten,feilhalten,Prefix,,to offer for sale,anbieten,verbergen
+halten,fernhalten,Prefix,,to keep away,abschirmen,heranlassen
+halten,festhalten,Prefix,,to hold on to; to record,packen,loslassen
+halten,freihalten,Prefix,,to keep free,reservieren,besetzen
+halten,gegenhalten,Prefix,,to hold up against; to counter,kontern,nachgeben
+halten,haushalten,Prefix,,to economise,wirtschaften,verschwenden
+halten,hinhalten,Prefix,,to hold out; to put off,vertrösten,erfüllen
+halten,hochhalten,Prefix,,to hold up,emporhalten,senken
+halten,innehalten,Prefix,,to pause,pausieren,weitermachen
+halten,instandhalten,Prefix,,to maintain,pflegen,verfallen lassen
+halten,maßhalten,Prefix,,to show moderation,sich mäßigen,übertreiben
+halten,mithalten,Prefix,,to keep up,Schritt halten,zurückfallen
+halten,offenhalten,Prefix,,to keep open,geöffnet lassen,schließen
+halten,sauberhalten,Prefix,,to keep clean,pflegen,verschmutzen
+halten,standhalten,Prefix,,to withstand,widerstehen,nachgeben
+halten,unterhalten,Prefix,,"to chat, converse",unterhaltsam sein,langweilen
+halten,verhalten,Prefix,,"to behave, act",sich benehmen,—
+halten,vorenthalten,Prefix,,to withhold,verweigern,geben
+halten,vorhalten,Prefix,,to hold up; to reproach,vorwerfen,loben
+halten,warmhalten,Prefix,,to keep warm,wärmen,auskühlen lassen
+halten,zuhalten,Prefix,,to hold shut; to cover,verschließen,öffnen
+halten,zurückhalten,Prefix,,to hold back,bremsen,freilassen
+halten,zusammenhalten,Prefix,,to stick together,sich verbünden,zerfallen
+heben,heben,Base,1,to lift,hochheben,senken
+heben,überheben,Prefix,,to overexert oneself,sich übernehmen,schonen
+hängen,hängen,Base,1,to hang (be hanging),baumeln,stehen
+hängen,vorhängen,Prefix,,to hang in front,davorhängen,abhängen
+hören,hören,Base,11,to hear,lauschen,überhören
+hören,abhören,Prefix,,to listen to; to wiretap,überwachen,—
+hören,anhören,Prefix,,to sound (like),zuhören,überhören
+hören,aufhören,Prefix,,to stop,enden,anfangen
+hören,einhören,Prefix,,to get used to the sound,sich hineinhören,weghören
+hören,gehören,Prefix,,to belong,besitzen,fehlen
+hören,heraushören,Prefix,,to detect (by hearing),erkennen,überhören
+hören,hineinhören,Prefix,,to listen in,lauschen,weghören
+hören,mithören,Prefix,,to overhear,lauschen,weghören
+hören,verhören,Prefix,,to interrogate; (sich) to mishear,befragen,—
+hören,zuhören,Prefix,,to listen to,lauschen,weghören
+hören,überhören,Prefix,,to not hear; to ignore,ignorieren,beachten
+kaufen,kaufen,Base,9,to buy,erwerben,verkaufen
+kaufen,ankaufen,Prefix,,to purchase,erwerben,verkaufen
+kaufen,aufkaufen,Prefix,,to buy up,erwerben,verkaufen
+kaufen,dazukaufen,Prefix,,to buy in addition,nachkaufen,verkaufen
+kaufen,einkaufen,Prefix,,to shop,besorgen,verkaufen
+kaufen,verkaufen,Prefix,,to sell,veräußern,kaufen
+kaufen,wegkaufen,Prefix,,to buy up,aufkaufen,liegen lassen
+kaufen,wiederkaufen,Prefix,,to buy again,zurückkaufen,verkaufen
+kaufen,zurückkaufen,Prefix,,to buy back,rückerwerben,verkaufen
+kaufen,zusammenkaufen,Prefix,,to buy up together,aufkaufen,verkaufen
+kehren,kehren,Base,2,to sweep; to turn,fegen,verschmutzen
+kehren,herauskehren,Prefix,,to show off,zur Schau stellen,verbergen
+kehren,wegkehren,Prefix,,to sweep away,wegfegen,liegen lassen
+kennen,kennen,Base,5,"to know (a person, a place)",wissen,verkennen
+kennen,anerkennen,Prefix,,to acknowledge,würdigen,ablehnen
+kennen,bekennen,Prefix,,"to profess, stand by",gestehen,leugnen
+kennen,erkennen,Prefix,,to recognise,identifizieren,verkennen
+kennen,verkennen,Prefix,,to misjudge,missverstehen,erkennen
+kennen,wiedererkennen,Prefix,,to recognise again,identifizieren,verkennen
+klingen,klingen,Base,1,to sound,tönen,verstummen
+klingen,herausklingen,Prefix,,to ring out,herausschallen,verklingen
+klären,klären,Base,3,to clarify,aufklären,verwirren
+klären,abklären,Prefix,,to clarify,prüfen,offenlassen
+klären,aufklären,Prefix,,to clear up; to inform,informieren,verschleiern
+klären,erklären,Prefix,,to explain,erläutern,verwirren
+kommen,kommen,Base,50,to come,ankommen,gehen
+kommen,abhandenkommen,Prefix,,to get lost,verloren gehen,auftauchen
+kommen,abkommen,Prefix,,to get away from; to deviate,sich entfernen,bleiben
+kommen,ankommen,Prefix,,to arrive; to depend on,eintreffen,abfahren
+kommen,auskommen,Prefix,,to get along (with),zurechtkommen,scheitern
+kommen,beikommen,Prefix,,"to get at, cope with",bezwingen,scheitern
+kommen,bekommen,Prefix,,"to get, receive",erhalten,geben
+kommen,daherkommen,Prefix,,to come along,auftauchen,weggehen
+kommen,dahinterkommen,Prefix,,to figure out,herausfinden,im Dunkeln tappen
+kommen,darankommen,Prefix,,to have one's turn,an die Reihe kommen,übergangen werden
+kommen,davonkommen,Prefix,,to get away with it,entkommen,erwischt werden
+kommen,dazukommen,Prefix,,to be added; to get round to,hinzukommen,wegfallen
+kommen,durchkommen,Prefix,,to get through; to pass,bestehen,steckenbleiben
+kommen,entgegenkommen,Prefix,,to approach; to accommodate,sich nähern,sich entfernen
+kommen,entkommen,Prefix,,to escape,fliehen,gefangen werden
+kommen,gleichkommen,Prefix,,"to amount to, to equal",entsprechen,abweichen
+kommen,heimkommen,Prefix,,to come home,zurückkehren,weggehen
+kommen,herabkommen,Prefix,,to come down,herunterkommen,hinaufgehen
+kommen,heraufkommen,Prefix,,to come up,heraufsteigen,hinuntergehen
+kommen,herauskommen,Prefix,,to come out,erscheinen,hineingehen
+kommen,herbeikommen,Prefix,,to come over,herankommen,wegbleiben
+kommen,hereinkommen,Prefix,,to come in,eintreten,hinausgehen
+kommen,herkommen,Prefix,,to come here,näherkommen,weggehen
+kommen,herumkommen,Prefix,,to get around,vermeiden,—
+kommen,herunterkommen,Prefix,,to come down; to go downhill,verwahrlosen,aufsteigen
+kommen,hervorkommen,Prefix,,to come forth,erscheinen,verschwinden
+kommen,hinaufkommen,Prefix,,to get up,hochkommen,hinunterkommen
+kommen,hinauskommen,Prefix,,to come out; to amount to,nach draußen gelangen,hereinkommen
+kommen,hinkommen,Prefix,,to get there,ankommen,wegbleiben
+kommen,hinunterkommen,Prefix,,to get down,absteigen,hinaufkommen
+kommen,hinzukommen,Prefix,,to be added,dazukommen,wegfallen
+kommen,hinüberkommen,Prefix,,to get across,gelangen,dableiben
+kommen,hochkommen,Prefix,,to come up,aufsteigen,absinken
+kommen,mitkommen,Prefix,,to come along; to keep up,begleiten,zurückbleiben
+kommen,nachkommen,Prefix,,to follow later; to comply with,folgen,vorausgehen
+kommen,nahekommen,Prefix,,to come close to,sich nähern,sich entfernen
+kommen,umkommen,Prefix,,"to die, perish",sterben,überleben
+kommen,unterkommen,Prefix,,to find accommodation,Unterkunft finden,obdachlos sein
+kommen,verkommen,Prefix,,to deteriorate,verwahrlosen,gedeihen
+kommen,vorankommen,Prefix,,to make progress,fortschreiten,stagnieren
+kommen,vorbeikommen,Prefix,,to drop by,besuchen,wegbleiben
+kommen,vorkommen,Prefix,,to occur; to seem,geschehen,fehlen
+kommen,vorwärtskommen,Prefix,,to get ahead,vorankommen,stagnieren
+kommen,wegkommen,Prefix,,to get away; to get lost,verschwinden,bleiben
+kommen,weiterkommen,Prefix,,to get further,fortschreiten,stagnieren
+kommen,wiederkommen,Prefix,,to come back,zurückkehren,wegbleiben
+kommen,zukommen,Prefix,,to approach; to be due to,sich nähern,sich entfernen
+kommen,zurechtkommen,Prefix,,to cope,klarkommen,scheitern
+kommen,zurückkommen,Prefix,,to come back,zurückkehren,wegbleiben
+kommen,zusammenkommen,Prefix,,to meet; to add up,sich treffen,auseinandergehen
+kommen,überkommen,Prefix,,to overcome (a feeling),ergreifen,verlassen
+kürzen,kürzen,Base,2,to shorten,verkürzen,verlängern
+kürzen,einkürzen,Prefix,,to shorten,kürzen,verlängern
+kürzen,wegkürzen,Prefix,,to cut away,streichen,hinzufügen
+laden,laden,Base,12,to load; to charge; to invite,beladen,entladen
+laden,aufladen,Prefix,,to charge; to load up,beladen,entladen
+laden,ausladen,Prefix,,to unload; to disinvite,entladen,einladen
+laden,beladen,Prefix,,to load,befüllen,entladen
+laden,einladen,Prefix,,to invite; to load in,bitten,ausladen
+laden,entladen,Prefix,,to unload; to discharge,ausladen,beladen
+laden,herausladen,Prefix,,to unload,ausladen,hineinladen
+laden,herunterladen,Prefix,,to download,downloaden,hochladen
+laden,hinaufladen,Prefix,,to load up,aufladen,hinunterladen
+laden,hineinladen,Prefix,,to load in,einladen,herausladen
+laden,hochladen,Prefix,,to upload,uploaden,herunterladen
+laden,vorladen,Prefix,,to summon,einbestellen,entlassen
+laden,wiederaufladen,Prefix,,to recharge,nachladen,entladen
+lassen,lassen,Base,30,"to let, to have something done",erlauben,verbieten
+lassen,ablassen,Prefix,,to drain; to let off,abfließen lassen,zurückhalten
+lassen,anlassen,Prefix,,to leave on; to start (an engine),anbehalten,ausmachen
+lassen,auflassen,Prefix,,to leave open,offen lassen,zumachen
+lassen,auslassen,Prefix,,to omit; to vent,weglassen,einfügen
+lassen,belassen,Prefix,,to leave as it is,bewenden lassen,ändern
+lassen,dalassen,Prefix,,to leave behind,zurücklassen,mitnehmen
+lassen,durchlassen,Prefix,,to let through,passieren lassen,aufhalten
+lassen,einlassen,Prefix,,to let in; (sich) to get involved,hereinlassen,abweisen
+lassen,entlassen,Prefix,,to dismiss; to release,kündigen,einstellen
+lassen,erlassen,Prefix,,to issue; to waive,erteilen,auferlegen
+lassen,fortlassen,Prefix,,to leave out,weglassen,einfügen
+lassen,freilassen,Prefix,,to release,befreien,festhalten
+lassen,herauslassen,Prefix,,to let out,rauslassen,drinnen lassen
+lassen,hereinlassen,Prefix,,to let in,eintreten lassen,abweisen
+lassen,herunterlassen,Prefix,,to lower,absenken,hochziehen
+lassen,hinauslassen,Prefix,,to let out,rauslassen,hereinlassen
+lassen,hinterlassen,Prefix,,"to leave behind (a message, an estate)",zurücklassen,mitnehmen
+lassen,hinunterlassen,Prefix,,to let down,absenken,hinaufziehen
+lassen,hinüberlassen,Prefix,,to let across,passieren lassen,zurückhalten
+lassen,loslassen,Prefix,,to let go,freigeben,festhalten
+lassen,nachlassen,Prefix,,to ease off; to decrease,abnehmen,zunehmen
+lassen,niederlassen,Prefix,,to settle (down),ansiedeln,wegziehen
+lassen,unterlassen,Prefix,,to refrain from,vermeiden,tun
+lassen,verlassen,Prefix,,to rely on,weggehen,bleiben
+lassen,vorbeilassen,Prefix,,to let pass,durchlassen,aufhalten
+lassen,vorlassen,Prefix,,to let go first,Vortritt gewähren,zurückstellen
+lassen,weglassen,Prefix,,to leave out,auslassen,einfügen
+lassen,zulassen,Prefix,,to allow; to admit,erlauben,verbieten
+lassen,zurücklassen,Prefix,,to leave behind,dalassen,mitnehmen
+lassen,überlassen,Prefix,,to leave to; to let have,abtreten,behalten
+laufen,laufen,Base,32,to run; to walk; to function,rennen,stehen
+laufen,ablaufen,Prefix,,to expire; to run off,vergehen,beginnen
+laufen,anlaufen,Prefix,,to start up; to run towards; to fog up,starten,auslaufen
+laufen,auslaufen,Prefix,,to run out; to leak; to set sail,enden,anlaufen
+laufen,belaufen,Prefix,,to amount to,betragen,—
+laufen,davonlaufen,Prefix,,to run away,weglaufen,bleiben
+laufen,durchlaufen,Prefix,,to run through; to pass through,absolvieren,abbrechen
+laufen,einlaufen,Prefix,,to arrive (train); to shrink,hereinlaufen,auslaufen
+laufen,entgegenlaufen,Prefix,,to run towards,entgegenrennen,wegrennen
+laufen,entlanglaufen,Prefix,,to run along,entlanggehen,—
+laufen,entlaufen,Prefix,,to run away (from),fliehen,zurückkehren
+laufen,erlaufen,Prefix,,to obtain by walking,durch Laufen erreichen,—
+laufen,fortlaufen,Prefix,,to run away,weglaufen,bleiben
+laufen,herauslaufen,Prefix,,to run out,auslaufen,hineinlaufen
+laufen,herbeilaufen,Prefix,,to come running,herbeieilen,weglaufen
+laufen,hereinlaufen,Prefix,,to run in,einlaufen,hinauslaufen
+laufen,herumlaufen,Prefix,,to run around,umherlaufen,stehen bleiben
+laufen,hinauflaufen,Prefix,,to run up,hochlaufen,hinunterlaufen
+laufen,hinauslaufen,Prefix,,to run out; to amount to,auf etwas hinauslaufen,hereinlaufen
+laufen,hinterherlaufen,Prefix,,to run after,nachlaufen,vorauslaufen
+laufen,hinunterlaufen,Prefix,,to run down,herablaufen,hinauflaufen
+laufen,leerlaufen,Prefix,,to run empty,auslaufen,sich füllen
+laufen,mitlaufen,Prefix,,to run along,mitgehen,zurückbleiben
+laufen,nachlaufen,Prefix,,to run after,hinterherlaufen,weglaufen
+laufen,schieflaufen,Prefix,,to go wrong,misslingen,gelingen
+laufen,umlaufen,Prefix,,to circulate; to run around,umrunden,—
+laufen,verlaufen,Prefix,,to get lost (on foot),sich verirren,sich zurechtfinden
+laufen,vorbeilaufen,Prefix,,to run past,vorbeigehen,stehen bleiben

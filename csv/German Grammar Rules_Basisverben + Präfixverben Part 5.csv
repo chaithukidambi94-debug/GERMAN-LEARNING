@@ -1,0 +1,301 @@
+Base verb,Verb,Type,Prefix verbs (count),Meaning (EN),Synonym (DE),Antonym (DE)
+stellen,umstellen,Prefix,,to switch over; to rearrange,ändern,beibehalten
+stellen,unterstellen,Prefix,,to assume; to impute; to shelter,beschuldigen,entlasten
+stellen,verstellen,Prefix,,to adjust; to block; to disguise,versperren,freimachen
+stellen,voranstellen,Prefix,,to put before,vorausschicken,nachstellen
+stellen,vorstellen,Prefix,,to introduce; to imagine,präsentieren,verbergen
+stellen,wiederherstellen,Prefix,,to restore,reparieren,zerstören
+stellen,zufriedenstellen,Prefix,,to satisfy,erfüllen,enttäuschen
+stellen,zurechtstellen,Prefix,,to arrange,ordnen,durcheinanderbringen
+stellen,zurückstellen,Prefix,,to put back; to defer,verschieben,vorziehen
+stellen,zusammenstellen,Prefix,,to compile,kombinieren,trennen
+stellen,zustellen,Prefix,,to deliver; to block,liefern,versperren
+stellen,überstellen,Prefix,,to hand over (to authorities),übergeben,behalten
+steuern,steuern,Base,8,"to steer, to control",lenken,treiben lassen
+steuern,aussteuern,Prefix,,to adjust (level),regulieren,unkontrolliert lassen
+steuern,durchsteuern,Prefix,,to steer through,hindurchsteuern,—
+steuern,fernsteuern,Prefix,,to control remotely,aus der Ferne lenken,selbst bedienen
+steuern,gegensteuern,Prefix,,to counteract,entgegenwirken,geschehen lassen
+steuern,hinsteuern,Prefix,,to steer there,ansteuern,wegsteuern
+steuern,nachsteuern,Prefix,,to readjust,korrigieren,—
+steuern,umsteuern,Prefix,,to change course,den Kurs ändern,beibehalten
+steuern,zusteuern,Prefix,,to head for,ansteuern,abwenden
+stimmen,stimmen,Base,7,to be correct; to tune,zutreffen,falsch sein
+stimmen,abstimmen,Prefix,,to vote; to coordinate; to reconcile,wählen,—
+stimmen,anstimmen,Prefix,,to strike up (a song),beginnen zu singen,verstummen
+stimmen,bestimmen,Prefix,,to determine,festlegen,offenlassen
+stimmen,einstimmen,Prefix,,to join in,mitsingen,widersprechen
+stimmen,umstimmen,Prefix,,to change someone's mind,überzeugen,beharren
+stimmen,verstimmen,Prefix,,to put out of tune; to annoy,verärgern,besänftigen
+stimmen,übereinstimmen,Prefix,,to agree; to match,einverstanden sein,abweichen
+stoßen,stoßen,Base,1,"to push, to bump",schubsen,ziehen
+stoßen,hineinstoßen,Prefix,,to thrust in,hineinrammen,herausziehen
+streichen,streichen,Base,1,to paint; to cross out,anstreichen,hinzufügen
+streichen,zusammenstreichen,Prefix,,to cut down,kürzen,erweitern
+streiten,streiten,Base,4,to argue,zanken,vertragen
+streiten,herumstreiten,Prefix,,to bicker,sich zanken,sich vertragen
+streiten,umstreiten,Prefix,,to dispute,bestreiten,anerkennen
+streiten,weiterstreiten,Prefix,,to keep arguing,fortfahren,aufhören
+streiten,zerstreiten,Prefix,,to fall out,sich entzweien,sich versöhnen
+suchen,suchen,Base,7,to search,forschen,finden
+suchen,aufsuchen,Prefix,,to visit; to seek out,besuchen,meiden
+suchen,aussuchen,Prefix,,to choose,auswählen,ablehnen
+suchen,besuchen,Prefix,,to visit,aufsuchen,meiden
+suchen,durchsuchen,Prefix,,to search,absuchen,—
+suchen,heraussuchen,Prefix,,to pick out,auswählen,verwerfen
+suchen,untersuchen,Prefix,,to examine,prüfen,übersehen
+suchen,versuchen,Prefix,,to try,probieren,unterlassen
+teilen,teilen,Base,10,to share; to divide,aufteilen,vereinen
+teilen,abteilen,Prefix,,to partition off,abtrennen,vereinen
+teilen,aufteilen,Prefix,,to divide up,verteilen,zusammenfügen
+teilen,austeilen,Prefix,,to hand out,verteilen,einsammeln
+teilen,durchteilen,Prefix,,to divide through,halbieren,zusammenfügen
+teilen,einteilen,Prefix,,to divide; to plan,gliedern,vermischen
+teilen,umteilen,Prefix,,to reassign,neu aufteilen,beibehalten
+teilen,unterteilen,Prefix,,to subdivide,gliedern,zusammenfassen
+teilen,verteilen,Prefix,,to distribute,austeilen,einsammeln
+teilen,zerteilen,Prefix,,to divide into pieces,zerlegen,zusammenfügen
+teilen,zuteilen,Prefix,,to allocate,zuweisen,wegnehmen
+tragen,tragen,Base,19,to carry; to wear,schleppen,absetzen
+tragen,abtragen,Prefix,,to demolish; to pay off,abbauen,aufbauen
+tragen,antragen,Prefix,,to offer,anbieten,zurückziehen
+tragen,auftragen,Prefix,,to apply; to serve; to commission,beauftragen,—
+tragen,austragen,Prefix,,to deliver; to hold (a competition),zustellen,—
+tragen,beitragen,Prefix,,to contribute,beisteuern,schaden
+tragen,betragen,Prefix,,to amount to,sich belaufen auf,—
+tragen,davontragen,Prefix,,to carry off; to suffer,erleiden,—
+tragen,eintragen,Prefix,,"to enter, register",vermerken,austragen
+tragen,ertragen,Prefix,,"to bear, endure",aushalten,ablehnen
+tragen,herantragen,Prefix,,to bring to,herbeitragen,wegtragen
+tragen,hinauftragen,Prefix,,to carry up,hochtragen,hinuntertragen
+tragen,mittragen,Prefix,,to share (a burden),mitverantworten,sich distanzieren
+tragen,nachtragen,Prefix,,to add later; to hold a grudge,ergänzen,verzeihen
+tragen,vertragen,Prefix,,"to get along, make up",aushalten,unverträglich sein
+tragen,vortragen,Prefix,,to perform; to recite,präsentieren,verschweigen
+tragen,wegtragen,Prefix,,to carry away,forttragen,herbringen
+tragen,zusammentragen,Prefix,,to collect,sammeln,verstreuen
+tragen,zutragen,Prefix,,to carry to; (sich) to happen,sich ereignen,—
+tragen,übertragen,Prefix,,to transfer; to broadcast,übermitteln,behalten
+treffen,treffen,Base,7,to meet; to hit,begegnen,verfehlen
+treffen,antreffen,Prefix,,"to find, meet",vorfinden,verpassen
+treffen,betreffen,Prefix,,to concern,angehen,verschonen
+treffen,eintreffen,Prefix,,to arrive; to come true,ankommen,abreisen
+treffen,wiedertreffen,Prefix,,to meet again,wiedersehen,verpassen
+treffen,zusammentreffen,Prefix,,to meet; to coincide,sich begegnen,sich verfehlen
+treffen,zutreffen,Prefix,,to be true,stimmen,falsch sein
+treffen,übertreffen,Prefix,,to surpass,übersteigen,unterbieten
+treiben,treiben,Base,12,to drive; to drift,antreiben,bremsen
+treiben,abtreiben,Prefix,,to drift off; to abort,abbrechen,austragen
+treiben,antreiben,Prefix,,"to drive, motivate",motivieren,bremsen
+treiben,austreiben,Prefix,,to drive out,vertreiben,einladen
+treiben,betreiben,Prefix,,to operate; to run,führen,stilllegen
+treiben,durchtreiben,Prefix,,to drive through,durchjagen,—
+treiben,eintreiben,Prefix,,to collect (debts),einfordern,erlassen
+treiben,herantreiben,Prefix,,to drive up,heranführen,wegtreiben
+treiben,hinaustreiben,Prefix,,to drive out,vertreiben,hineintreiben
+treiben,umtreiben,Prefix,,to preoccupy,beunruhigen,beruhigen
+treiben,vertreiben,Prefix,,to drive away; to sell (distribute),verjagen,anlocken
+treiben,vorantreiben,Prefix,,to push forward,beschleunigen,bremsen
+treiben,übertreiben,Prefix,,to exaggerate,aufbauschen,untertreiben
+treten,treten,Base,16,to step; to kick,schreiten,zurückweichen
+treten,abtreten,Prefix,,to cede; to step down,übergeben,behalten
+treten,antreten,Prefix,,to start (a job); to line up,beginnen,verweigern
+treten,auftreten,Prefix,,to appear; to occur,erscheinen,abtreten
+treten,austreten,Prefix,,to leave (an organisation); to leak,verlassen,eintreten
+treten,betreten,Prefix,,to enter,hineingehen,verlassen
+treten,eintreten,Prefix,,to enter; to join; to occur,hineingehen,austreten
+treten,entgegentreten,Prefix,,to oppose,sich widersetzen,nachgeben
+treten,herantreten,Prefix,,to approach,sich nähern,zurückweichen
+treten,hervortreten,Prefix,,to emerge,vortreten,sich verbergen
+treten,hintreten,Prefix,,to step up,sich stellen,weggehen
+treten,hinzutreten,Prefix,,to join; to be added,sich anschließen,weggehen
+treten,vertreten,Prefix,,to represent,repräsentieren,—
+treten,vortreten,Prefix,,to step forward,vorkommen,zurücktreten
+treten,zertreten,Prefix,,to trample,zerstampfen,—
+treten,zurücktreten,Prefix,,to resign; to step back,abdanken,vortreten
+treten,übertreten,Prefix,,to convert; to violate; to step over,überschreiten,einhalten
+trinken,trinken,Base,1,to drink,schlucken,dursten
+trinken,volltrinken,Prefix,,to drink oneself full,sich betrinken,nüchtern bleiben
+träumen,träumen,Base,2,to dream,fantasieren,wachen
+träumen,wegträumen,Prefix,,to dream away,sich wegwünschen,aufwachen
+träumen,weiterträumen,Prefix,,to keep dreaming,fortträumen,aufwachen
+tun,tun,Base,15,to do,machen,unterlassen
+tun,abtun,Prefix,,to dismiss,erledigen,ernst nehmen
+tun,antun,Prefix,,to do to (harm),zufügen,ersparen
+tun,auftun,Prefix,,to open (colloq.),öffnen,schließen
+tun,dazutun,Prefix,,to add,hinzufügen,weglassen
+tun,großtun,Prefix,,to boast,angeben,untertreiben
+tun,hineintun,Prefix,,to put in,einfüllen,herausnehmen
+tun,hintun,Prefix,,to put there,platzieren,wegnehmen
+tun,hinzutun,Prefix,,to add,ergänzen,weglassen
+tun,kundtun,Prefix,,to announce,verkünden,verschweigen
+tun,mittun,Prefix,,to join in,mitmachen,zuschauen
+tun,nachtun,Prefix,,to emulate,nachahmen,vorangehen
+tun,vertun,Prefix,,to make a mistake (colloquial),verschwenden,sparen
+tun,wegtun,Prefix,,to put away,beseitigen,herholen
+tun,zusammentun,Prefix,,to join forces,sich vereinigen,sich trennen
+tun,zutun,Prefix,,to add; to close,schließen,öffnen
+wachsen,wachsen,Base,12,to grow,zunehmen,schrumpfen
+wachsen,anwachsen,Prefix,,to increase; to take root,zunehmen,schrumpfen
+wachsen,aufwachsen,Prefix,,to grow up,groß werden,—
+wachsen,bewachsen,Prefix,,to overgrow,bedecken,kahl sein
+wachsen,entwachsen,Prefix,,to outgrow,herauswachsen,—
+wachsen,erwachsen,Prefix,,to arise,sich ergeben,—
+wachsen,heranwachsen,Prefix,,to grow up,reifen,schrumpfen
+wachsen,hineinwachsen,Prefix,,to grow into,hineinfinden,—
+wachsen,nachwachsen,Prefix,,to grow back,nachkommen,absterben
+wachsen,verwachsen,Prefix,,to grow together,zusammenwachsen,sich trennen
+wachsen,zusammenwachsen,Prefix,,to grow together,sich vereinigen,sich trennen
+wachsen,zuwachsen,Prefix,,to become overgrown,zuwuchern,freilegen
+wachsen,überwachsen,Prefix,,to overgrow,überwuchern,freilegen
+wandern,wandern,Base,6,to hike; to wander,marschieren,rasten
+wandern,abwandern,Prefix,,to migrate away,wegziehen,zuwandern
+wandern,auswandern,Prefix,,to emigrate,emigrieren,einwandern
+wandern,durchwandern,Prefix,,to hike through,durchstreifen,—
+wandern,einwandern,Prefix,,to immigrate,immigrieren,auswandern
+wandern,weiterwandern,Prefix,,to hike on,fortsetzen,rasten
+wandern,zuwandern,Prefix,,to immigrate (to),einwandern,abwandern
+warten,warten,Base,1,to wait,abwarten,handeln
+warten,weiterwarten,Prefix,,to keep waiting,ausharren,gehen
+waschen,waschen,Base,1,to wash,säubern,beschmutzen
+waschen,weißwaschen,Prefix,,to whitewash,rechtfertigen,beschuldigen
+wechseln,wechseln,Base,3,"to change, to exchange",tauschen,beibehalten
+wechseln,hinüberwechseln,Prefix,,to switch over,übergehen,dableiben
+wechseln,umwechseln,Prefix,,to exchange (money),tauschen,behalten
+wechseln,zurückwechseln,Prefix,,to switch back,zurückkehren,bleiben
+weisen,weisen,Base,14,to show; to point,zeigen,verbergen
+weisen,abweisen,Prefix,,to turn away,zurückweisen,aufnehmen
+weisen,anweisen,Prefix,,to instruct; to transfer (money),anordnen,—
+weisen,aufweisen,Prefix,,"to show, exhibit",zeigen,fehlen
+weisen,ausweisen,Prefix,,to expel; to prove identity,abschieben,aufnehmen
+weisen,beweisen,Prefix,,to prove,belegen,widerlegen
+weisen,einweisen,Prefix,,to admit; to instruct,einführen,entlassen
+weisen,hinweisen,Prefix,,to point out,aufmerksam machen,verschweigen
+weisen,nachweisen,Prefix,,to prove; to demonstrate,belegen,widerlegen
+weisen,unterweisen,Prefix,,to instruct,unterrichten,—
+weisen,verweisen,Prefix,,to refer; to expel,verweisen auf,—
+weisen,vorweisen,Prefix,,"to show, produce",vorzeigen,verbergen
+weisen,zurückweisen,Prefix,,to reject,ablehnen,annehmen
+weisen,zuweisen,Prefix,,to assign,zuteilen,wegnehmen
+weisen,überweisen,Prefix,,to transfer (money); to refer,transferieren,abheben
+wenden,wenden,Base,8,to turn,drehen,beibehalten
+wenden,abwenden,Prefix,,to avert; (sich) to turn away,abkehren,zuwenden
+wenden,anwenden,Prefix,,"to apply, use",benutzen,unterlassen
+wenden,aufwenden,Prefix,,to expend,investieren,sparen
+wenden,einwenden,Prefix,,to object,widersprechen,zustimmen
+wenden,entwenden,Prefix,,to steal (formal),stehlen,zurückgeben
+wenden,umwenden,Prefix,,to turn around,drehen,—
+wenden,verwenden,Prefix,,to use,benutzen,vernachlässigen
+wenden,zuwenden,Prefix,,to turn towards,sich widmen,abwenden
+werben,werben,Base,1,to advertise; to recruit,bewerben,abschrecken
+werben,zurückwerben,Prefix,,to win back,zurückgewinnen,verlieren
+werfen,werfen,Base,21,to throw,schleudern,fangen
+werfen,abwerfen,Prefix,,to throw off; to yield (profit),fallen lassen,aufnehmen
+werfen,anwerfen,Prefix,,to start (an engine),starten,abstellen
+werfen,aufwerfen,Prefix,,to raise (a question); to throw up,aufschütten,einebnen
+werfen,auswerfen,Prefix,,to cast out,ausstoßen,aufnehmen
+werfen,bewerfen,Prefix,,to pelt,bombardieren,—
+werfen,einwerfen,Prefix,,to throw in; to insert (a coin),hineinwerfen,herausnehmen
+werfen,entwerfen,Prefix,,to design,planen,ausführen
+werfen,herauswerfen,Prefix,,to throw out,hinauswerfen,hereinlassen
+werfen,hinauswerfen,Prefix,,to throw out,rausschmeißen,hereinlassen
+werfen,hineinwerfen,Prefix,,to throw in,einwerfen,herausholen
+werfen,hinwerfen,Prefix,,to throw down; to chuck in,hinschmeißen,aufheben
+werfen,hochwerfen,Prefix,,to throw up,emporwerfen,auffangen
+werfen,niederwerfen,Prefix,,to throw down; to suppress,besiegen,aufrichten
+werfen,sich überwerfen,Prefix,,to throw over; (sich) to quarrel,sich zerstreiten,sich versöhnen
+werfen,umwerfen,Prefix,,to knock over; to astonish,umstoßen,aufstellen
+werfen,unterwerfen,Prefix,,to subjugate,bezwingen,befreien
+werfen,verwerfen,Prefix,,"to reject, discard",ablehnen,annehmen
+werfen,vorwerfen,Prefix,,to reproach,beschuldigen,loben
+werfen,wegwerfen,Prefix,,to throw away,entsorgen,aufheben
+werfen,zurückwerfen,Prefix,,to throw back,zurückschleudern,fangen
+werfen,zuwerfen,Prefix,,to throw to; to slam,zuspielen,—
+wiegen,wiegen,Base,3,to weigh,abwiegen,—
+wiegen,abwiegen,Prefix,,to weigh out,wiegen,schätzen
+wiegen,auswiegen,Prefix,,to weigh out,abwiegen,—
+wiegen,überwiegen,Prefix,,to predominate,dominieren,unterliegen
+wirken,wirken,Base,11,to work; to have an effect,bewirken,versagen
+wirken,auswirken,Prefix,,to affect,beeinflussen,folgenlos bleiben
+wirken,bewirken,Prefix,,to cause,verursachen,verhindern
+wirken,einwirken,Prefix,,to influence,beeinflussen,—
+wirken,entgegenwirken,Prefix,,to counteract,bekämpfen,fördern
+wirken,erwirken,Prefix,,"to obtain, secure",erreichen,scheitern
+wirken,gegenwirken,Prefix,,to counteract,entgegenwirken,unterstützen
+wirken,hinwirken,Prefix,,to work towards,anstreben,—
+wirken,mitwirken,Prefix,,to participate,mitmachen,sich heraushalten
+wirken,nachwirken,Prefix,,to have a lasting effect,fortdauern,verklingen
+wirken,verwirken,Prefix,,to forfeit,verlieren,verdienen
+wirken,zusammenwirken,Prefix,,to cooperate,kooperieren,gegeneinander arbeiten
+wischen,wischen,Base,3,to wipe,abwischen,beschmutzen
+wischen,fortwischen,Prefix,,to wipe away,wegwischen,liegen lassen
+wischen,herumwischen,Prefix,,to wipe around,reiben,—
+wischen,hinwegwischen,Prefix,,to sweep aside,beiseitefegen,beachten
+wohnen,wohnen,Base,2,to live (reside),leben,ausziehen
+wohnen,bewohnen,Prefix,,to inhabit,besiedeln,verlassen
+wohnen,zusammenwohnen,Prefix,,to live together,zusammenleben,getrennt wohnen
+wägen,wägen,Base,2,to weigh (literary),abwägen,—
+wägen,abwägen,Prefix,,to weigh up,erwägen,—
+wägen,erwägen,Prefix,,to consider,bedenken,verwerfen
+wählen,wählen,Base,6,to choose; to vote; to dial,auswählen,ablehnen
+wählen,abwählen,Prefix,,to vote out; to drop (a subject),absetzen,wählen
+wählen,anwählen,Prefix,,to dial; to select,auswählen,—
+wählen,auswählen,Prefix,,to choose,selektieren,verwerfen
+wählen,erwählen,Prefix,,"to elect, choose (lit.)",auserwählen,verwerfen
+wählen,verwählen,Prefix,,to dial the wrong number,falsch wählen,richtig wählen
+wählen,wiederwählen,Prefix,,to re-elect,bestätigen,abwählen
+zahlen,zahlen,Base,8,to pay,bezahlen,kassieren
+zahlen,abzahlen,Prefix,,to pay off,abtragen,schulden
+zahlen,anzahlen,Prefix,,to make a down payment,vorauszahlen,—
+zahlen,auszahlen,Prefix,,to pay out,aushändigen,einzahlen
+zahlen,bezahlen,Prefix,,to pay,begleichen,schulden
+zahlen,dazuzahlen,Prefix,,to pay extra,zuzahlen,erstatten
+zahlen,einzahlen,Prefix,,to pay in,einlegen,auszahlen
+zahlen,nachzahlen,Prefix,,to pay extra,nachentrichten,erstatten
+zahlen,zurückzahlen,Prefix,,to repay,erstatten,borgen
+zeigen,zeigen,Base,4,to show,vorführen,verbergen
+zeigen,aufzeigen,Prefix,,to point out,darlegen,verschweigen
+zeigen,bezeigen,Prefix,,to show (formal),erweisen,verbergen
+zeigen,erzeigen,Prefix,,to show (lit.),erweisen,—
+zeigen,vorzeigen,Prefix,,"to show, present",präsentieren,verbergen
+ziehen,ziehen,Base,44,to pull,zerren,schieben
+ziehen,abziehen,Prefix,,to deduct; to withdraw,subtrahieren,addieren
+ziehen,anziehen,Prefix,,to get dressed,anlegen,ausziehen
+ziehen,aufziehen,Prefix,,to raise (children); to wind up; to draw up,großziehen,—
+ziehen,auseinanderziehen,Prefix,,to pull apart,trennen,zusammenschieben
+ziehen,ausziehen,Prefix,,to undress,ablegen,anziehen
+ziehen,beziehen,Prefix,,to refer; to cover (a bed),erhalten,—
+ziehen,dahinziehen,Prefix,,to move along,vorüberziehen,stehen bleiben
+ziehen,durchziehen,Prefix,,to carry through; to pull through,durchführen,abbrechen
+ziehen,einziehen,Prefix,,to move in; to collect,hineinziehen,ausziehen
+ziehen,emporziehen,Prefix,,to pull up,hochziehen,herabziehen
+ziehen,entziehen,Prefix,,"to withdraw, deprive",wegnehmen,geben
+ziehen,erziehen,Prefix,,"to raise, educate",aufziehen,verwöhnen
+ziehen,fortziehen,Prefix,,to move away,wegziehen,bleiben
+ziehen,herabziehen,Prefix,,to pull down,herunterziehen,hochziehen
+ziehen,heranziehen,Prefix,,"to draw on, to consult",hinzuziehen,ausschließen
+ziehen,heraufziehen,Prefix,,to pull up,hochziehen,herunterziehen
+ziehen,herausziehen,Prefix,,to pull out,herausnehmen,hineinstecken
+ziehen,hereinziehen,Prefix,,to pull in,hineinziehen,hinausziehen
+ziehen,herumziehen,Prefix,,to roam,umherziehen,sesshaft sein
+ziehen,herunterziehen,Prefix,,to pull down,herabziehen,hochziehen
+ziehen,hervorziehen,Prefix,,to pull out,herausziehen,hineinstecken
+ziehen,herziehen,Prefix,,to move here; to badmouth,herbeiziehen,wegschieben
+ziehen,herüberziehen,Prefix,,to pull over,herüberholen,hinüberziehen
+ziehen,hinaufziehen,Prefix,,to pull up,hochziehen,hinunterziehen
+ziehen,hinausziehen,Prefix,,to pull out; to drag on,auswandern,hereinziehen
+ziehen,hineinziehen,Prefix,,to pull in; to involve,hineinbefördern,herausziehen
+ziehen,hinterherziehen,Prefix,,to drag along behind,nachziehen,vorangehen
+ziehen,hinunterziehen,Prefix,,to pull down,herabziehen,hochziehen
+ziehen,hinziehen,Prefix,,to attract; to drag on,hinzerren,wegschieben
+ziehen,hinzuziehen,Prefix,,to consult,beiziehen,ausschließen
+ziehen,hinüberziehen,Prefix,,to pull across,überzeugen,wegziehen
+ziehen,hochziehen,Prefix,,to pull up,hinaufziehen,herunterlassen
+ziehen,mitziehen,Prefix,,to go along,folgen,zurückbleiben
+ziehen,nachziehen,Prefix,,to follow suit; to tighten,folgen,vorausgehen
+ziehen,umziehen,Prefix,,to change clothes,übersiedeln,bleiben
+ziehen,unterziehen,Prefix,,to undergo,aussetzen,verschonen
+ziehen,verziehen,Prefix,,to distort; to spoil (a child),wegziehen,bleiben
+ziehen,vorbeiziehen,Prefix,,to pass by,vorüberziehen,stehen bleiben
+ziehen,vorziehen,Prefix,,to prefer; to bring forward,bevorzugen,zurückstellen
+ziehen,wegziehen,Prefix,,to move away,übersiedeln,bleiben

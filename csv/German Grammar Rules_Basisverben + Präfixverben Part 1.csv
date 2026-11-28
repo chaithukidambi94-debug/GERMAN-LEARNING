@@ -1,0 +1,301 @@
+Base verb,Verb,Type,Prefix verbs (count),Meaning (EN),Synonym (DE),Antonym (DE)
+antworten,antworten,Base,1,to answer (a person),erwidern,fragen
+antworten,beantworten,Prefix,,"to answer, reply to",erwidern,fragen
+arbeiten,arbeiten,Base,10,to work,schaffen,ruhen
+arbeiten,ausarbeiten,Prefix,,"to draw up, develop",erstellen,vernachlässigen
+arbeiten,bearbeiten,Prefix,,"to process, edit",verarbeiten,liegen lassen
+arbeiten,einarbeiten,Prefix,,to train in; to incorporate,einführen,—
+arbeiten,erarbeiten,Prefix,,"to work out, develop",sich aneignen,—
+arbeiten,mitarbeiten,Prefix,,to collaborate,mitwirken,sich heraushalten
+arbeiten,nacharbeiten,Prefix,,to rework; to make up work,überarbeiten,—
+arbeiten,verarbeiten,Prefix,,to process; to digest (information),bearbeiten,roh lassen
+arbeiten,weiterarbeiten,Prefix,,to keep working,fortfahren,aufhören
+arbeiten,zusammenarbeiten,Prefix,,to cooperate,kooperieren,gegeneinander arbeiten
+arbeiten,überarbeiten,Prefix,,to revise,verbessern,belassen
+backen,backen,Base,1,to bake,garen,—
+backen,vorbacken,Prefix,,to pre-bake,vorgaren,fertig backen
+bauen,bauen,Base,1,to build,errichten,abreißen
+bauen,wiederaufbauen,Prefix,,to rebuild,rekonstruieren,zerstören
+bieten,bieten,Base,8,to offer; to bid,anbieten,annehmen
+bieten,aufbieten,Prefix,,"to muster, summon",mobilisieren,zurückhalten
+bieten,darbieten,Prefix,,"to present, perform",vortragen,verbergen
+bieten,entbieten,Prefix,,"to send (greetings, formal)",übermitteln,—
+bieten,erbieten,Prefix,,to offer (sich erbieten),anbieten,verweigern
+bieten,feilbieten,Prefix,,to offer for sale,verkaufen,kaufen
+bieten,gebieten,Prefix,,to command; to demand,befehlen,erlauben
+bieten,unterbieten,Prefix,,to undercut,unterschreiten,überbieten
+bieten,überbieten,Prefix,,to outbid; to surpass,übertreffen,unterbieten
+binden,binden,Base,12,to tie,knüpfen,lösen
+binden,anbinden,Prefix,,to tie up; to connect,festbinden,losbinden
+binden,einbinden,Prefix,,to bind (a book); to integrate,integrieren,ausschließen
+binden,entbinden,Prefix,,to release; to deliver (a baby),befreien,verpflichten
+binden,festbinden,Prefix,,to tie down,anbinden,losbinden
+binden,hochbinden,Prefix,,to tie up,aufbinden,herunterlassen
+binden,losbinden,Prefix,,"to untie, unleash",lösen,festbinden
+binden,umbinden,Prefix,,"to put on (tie, apron)",anlegen,abnehmen
+binden,unterbinden,Prefix,,"to prevent, stop",verhindern,erlauben
+binden,verbinden,Prefix,,to connect; to bandage,verknüpfen,trennen
+binden,zubinden,Prefix,,to tie shut,zuknoten,aufbinden
+binden,zurückbinden,Prefix,,to tie back,festbinden,freilassen
+binden,zusammenbinden,Prefix,,to tie together,bündeln,auseinandernehmen
+bleiben,bleiben,Base,10,"to stay, to remain",verweilen,gehen
+bleiben,aufbleiben,Prefix,,to stay up; to stay open,wach bleiben,schlafen gehen
+bleiben,ausbleiben,Prefix,,to fail to appear,fernbleiben,eintreten
+bleiben,dabeibleiben,Prefix,,to stick with it,durchhalten,aufgeben
+bleiben,dableiben,Prefix,,to stay (here),verweilen,weggehen
+bleiben,dranbleiben,Prefix,,to keep at it,weitermachen,aufgeben
+bleiben,fernbleiben,Prefix,,to stay away,wegbleiben,erscheinen
+bleiben,unterbleiben,Prefix,,"to not happen, be omitted",wegfallen,stattfinden
+bleiben,verbleiben,Prefix,,to remain; to agree (on),übrig bleiben,weggehen
+bleiben,wegbleiben,Prefix,,to stay away,fernbleiben,kommen
+bleiben,zurückbleiben,Prefix,,to stay behind,hinterherhinken,vorankommen
+brechen,brechen,Base,15,to break,zerbrechen,heilen
+brechen,abbrechen,Prefix,,"to break off, cancel",beenden,fortsetzen
+brechen,anbrechen,Prefix,,"to begin (day, night)",beginnen,enden
+brechen,aufbrechen,Prefix,,to break open; to set off,losgehen,bleiben
+brechen,ausbrechen,Prefix,,to break out,fliehen,bleiben
+brechen,durchbrechen,Prefix,,to break through (insep.); to break in two (sep.),durchstoßen,zusammenhalten
+brechen,einbrechen,Prefix,,to break in; to collapse,eindringen,standhalten
+brechen,erbrechen,Prefix,,to vomit,sich übergeben,bei sich behalten
+brechen,hereinbrechen,Prefix,,to set in suddenly,anbrechen,vergehen
+brechen,herunterbrechen,Prefix,,to break down (analysis),aufschlüsseln,zusammenfassen
+brechen,hervorbrechen,Prefix,,to burst forth,hervorquellen,zurückhalten
+brechen,losbrechen,Prefix,,"to break loose, start",ausbrechen,abklingen
+brechen,unterbrechen,Prefix,,to interrupt,pausieren,fortsetzen
+brechen,verbrechen,Prefix,,to commit (a crime),begehen,unterlassen
+brechen,wegbrechen,Prefix,,to break away,zusammenbrechen,bestehen bleiben
+brechen,zusammenbrechen,Prefix,,to collapse,kollabieren,standhalten
+bringen,bringen,Base,31,to bring,befördern,holen
+bringen,abbringen,Prefix,,to dissuade,abhalten,überzeugen
+bringen,anbringen,Prefix,,"to attach, install",befestigen,abnehmen
+bringen,aufbringen,Prefix,,to raise (money); to muster,beschaffen,sparen
+bringen,ausbringen,Prefix,,to propose (a toast); to spread,verteilen,einsammeln
+bringen,beibringen,Prefix,,to teach; to inflict,lehren,verlernen
+bringen,darbringen,Prefix,,to offer,opfern,wegnehmen
+bringen,dazubringen,Prefix,,to get someone to do something,bewegen,abhalten
+bringen,durchbringen,Prefix,,to get through; to support,versorgen,verschwenden
+bringen,einbringen,Prefix,,to bring in; to yield,beisteuern,entnehmen
+bringen,fertigbringen,Prefix,,to manage,schaffen,scheitern
+bringen,herausbringen,Prefix,,to bring out; to find out,veröffentlichen,zurückhalten
+bringen,herumbringen,Prefix,,to get through (time),verbringen,—
+bringen,hervorbringen,Prefix,,to produce,erzeugen,vernichten
+bringen,hinaufbringen,Prefix,,to take up,hochtragen,hinunterbringen
+bringen,to take up,Prefix,,to take out,rausbringen,hereinbringen
+bringen,hinbringen,Prefix,,to take there,liefern,abholen
+bringen,hochbringen,Prefix,,to bring up,hinaufbringen,hinunterbringen
+bringen,mitbringen,Prefix,,to bring along,bringen,zurücklassen
+bringen,nahebringen,Prefix,,to bring home to,vermitteln,entfremden
+bringen,umbringen,Prefix,,to kill,töten,retten
+bringen,unterbringen,Prefix,,to accommodate,beherbergen,ausquartieren
+bringen,verbringen,Prefix,,to spend (time),zubringen,vergeuden
+bringen,vorbringen,Prefix,,to put forward,äußern,verschweigen
+bringen,wegbringen,Prefix,,to take away,fortschaffen,herbringen
+bringen,weiterbringen,Prefix,,to advance,fördern,zurückwerfen
+bringen,wiederbringen,Prefix,,to bring back,zurückbringen,wegnehmen
+bringen,zubringen,Prefix,,to spend (time),verbringen,—
+bringen,zurechtbringen,Prefix,,to put right,in Ordnung bringen,durcheinanderbringen
+bringen,zurückbringen,Prefix,,to bring back,zurückgeben,mitnehmen
+bringen,zusammenbringen,Prefix,,to bring together,vereinen,trennen
+bringen,überbringen,Prefix,,to deliver (a message),übermitteln,abholen
+danken,danken,Base,1,to thank,sich bedanken,—
+danken,bedanken,Prefix,,to say thank you,sich bedanken,—
+decken,decken,Base,8,to cover,bedecken,aufdecken
+decken,abdecken,Prefix,,to cover; to clear (table),zudecken,aufdecken
+decken,aufdecken,Prefix,,to uncover,enthüllen,verdecken
+decken,bedecken,Prefix,,to cover,zudecken,aufdecken
+decken,eindecken,Prefix,,to stock up,versorgen,—
+decken,entdecken,Prefix,,to discover,finden,verdecken
+decken,verdecken,Prefix,,"to hide, obscure",verbergen,enthüllen
+decken,zudecken,Prefix,,to cover up,bedecken,aufdecken
+decken,überdecken,Prefix,,to cover over,verdecken,freilegen
+denken,denken,Base,18,to think,überlegen,—
+denken,andenken,Prefix,,to think through (first steps),ansatzweise prüfen,durchdenken
+denken,ausdenken,Prefix,,to think up,erfinden,übernehmen
+denken,bedenken,Prefix,,to consider,erwägen,übersehen
+denken,durchdenken,Prefix,,to think through,überlegen,übereilen
+denken,erdenken,Prefix,,"to devise, invent",erfinden,—
+denken,gedenken,Prefix,,to commemorate,erinnern,vergessen
+denken,hineindenken,Prefix,,to put oneself into,sich einfühlen,sich distanzieren
+denken,hinzudenken,Prefix,,to imagine added,ergänzen,weglassen
+denken,mitdenken,Prefix,,to think along,aufpassen,abschalten
+denken,nachdenken,Prefix,,to think about,grübeln,handeln
+denken,umdenken,Prefix,,to rethink,neu überlegen,festhalten
+denken,verdenken,Prefix,,to blame (jemandem etwas verdenken),übelnehmen,verzeihen
+denken,vorausdenken,Prefix,,to think ahead,vorausplanen,zurückblicken
+denken,vordenken,Prefix,,to think ahead,vorausdenken,nachdenken
+denken,weiterdenken,Prefix,,to think further,fortsetzen,aufhören
+denken,zurückdenken,Prefix,,to think back,sich erinnern,vorausdenken
+denken,zusammendenken,Prefix,,to think together,verknüpfen,trennen
+denken,überdenken,Prefix,,to rethink,prüfen,übereilen
+drehen,drehen,Base,1,"to turn, to twist",wenden,festhalten
+drehen,herunterdrehen,Prefix,,to turn down,drosseln,aufdrehen
+dringen,dringen,Base,1,"to penetrate, to press",eindringen,zurückweichen
+dringen,hervordringen,Prefix,,to emerge,hervorkommen,zurückweichen
+drängen,drängen,Base,1,"to push, to urge",schieben,zurückhalten
+drängen,vordrängen,Prefix,,to push to the front,sich vordrängeln,sich hinten anstellen
+essen,essen,Base,2,to eat,speisen,fasten
+essen,durchessen,Prefix,,to eat one's way through,durchfuttern,fasten
+essen,vollessen,Prefix,,to stuff oneself,sich satt essen,hungern
+fahren,fahren,Base,36,"to drive, to travel (by vehicle)",reisen,bleiben
+fahren,abfahren,Prefix,,to depart,losfahren,ankommen
+fahren,anfahren,Prefix,,to drive up to; to hit,ansteuern,wegfahren
+fahren,auffahren,Prefix,,to drive up; to serve (food),aufprallen,zurückbleiben
+fahren,ausfahren,Prefix,,to take out for a drive,spazieren fahren,einfahren
+fahren,befahren,Prefix,,to drive on (a road),benutzen,meiden
+fahren,davonfahren,Prefix,,to drive off,wegfahren,ankommen
+fahren,durchfahren,Prefix,,to drive through,passieren,anhalten
+fahren,einfahren,Prefix,,to drive in; to break in (a car),hineinfahren,ausfahren
+fahren,entfahren,Prefix,,to slip out,entschlüpfen,zurückhalten
+fahren,erfahren,Prefix,,to experience; to learn,erleben,verpassen
+fahren,heranfahren,Prefix,,to drive up to,hinfahren,wegfahren
+fahren,hereinfahren,Prefix,,to drive in,einfahren,hinausfahren
+fahren,herfahren,Prefix,,to drive here,herkommen,wegfahren
+fahren,herunterfahren,Prefix,,to shut down,abschalten,hochfahren
+fahren,hinauffahren,Prefix,,to drive up,hochfahren,hinunterfahren
+fahren,hinausfahren,Prefix,,to drive out,rausfahren,hereinfahren
+fahren,hineinfahren,Prefix,,to drive in(to),einfahren,hinausfahren
+fahren,hinfahren,Prefix,,to drive there,anreisen,wegfahren
+fahren,hinterherfahren,Prefix,,to drive after,nachfahren,vorausfahren
+fahren,hinunterfahren,Prefix,,to drive down,abfahren,hinauffahren
+fahren,hinüberfahren,Prefix,,to drive across,übersetzen,herüberfahren
+fahren,hochfahren,Prefix,,to boot up; to start up,starten,herunterfahren
+fahren,losfahren,Prefix,,to set off,starten,anhalten
+fahren,mitfahren,Prefix,,to ride along,begleiten,zurückbleiben
+fahren,nachfahren,Prefix,,to follow (by car),folgen,vorausfahren
+fahren,umfahren,Prefix,,to run over (sep.); to drive around (insep.),herumfahren,überfahren
+fahren,unterfahren,Prefix,,to pass under,unterqueren,überfahren
+fahren,verfahren,Prefix,,to take the wrong road,sich verirren,richtig fahren
+fahren,vorbeifahren,Prefix,,to drive past,passieren,anhalten
+fahren,vorfahren,Prefix,,to drive up (to the entrance),vorausfahren,zurückbleiben
+fahren,wegfahren,Prefix,,to drive away,abreisen,ankommen
+fahren,weiterfahren,Prefix,,to continue driving,fortfahren,anhalten
+fahren,zufahren,Prefix,,to drive towards,ansteuern,wegfahren
+fahren,zurückfahren,Prefix,,to drive back,heimkehren,hinfahren
+fahren,zusammenfahren,Prefix,,to flinch,zusammenzucken,sich entspannen
+fahren,überfahren,Prefix,,to run over; to ignore (a red light),anfahren,ausweichen
+fallen,fallen,Base,17,to fall,stürzen,steigen
+fallen,abfallen,Prefix,,to fall off; to drop,sinken,ansteigen
+fallen,anfallen,Prefix,,to attack; to accrue,entstehen,ausbleiben
+fallen,anheimfallen,Prefix,,to fall to (formal),zufallen,entgehen
+fallen,befallen,Prefix,,to befall,angreifen,verschonen
+fallen,durchfallen,Prefix,,to fail (an exam),scheitern,bestehen
+fallen,herabfallen,Prefix,,to fall down,hinunterfallen,aufsteigen
+fallen,hereinfallen,Prefix,,to be fooled,reinfallen,durchschauen
+fallen,herunterfallen,Prefix,,to fall down,hinabfallen,hinaufsteigen
+fallen,hinausfallen,Prefix,,to fall out,rausfallen,hineinfallen
+fallen,umfallen,Prefix,,to fall over,kippen,stehen bleiben
+fallen,verfallen,Prefix,,to decay; to expire,zerfallen,erhalten
+fallen,vorfallen,Prefix,,"to occur, happen",passieren,ausbleiben
+fallen,wegfallen,Prefix,,to be dropped,entfallen,bleiben
+fallen,zerfallen,Prefix,,to disintegrate,auseinanderfallen,zusammenhalten
+fallen,zufallen,Prefix,,to fall shut; to fall to,sich schließen,aufgehen
+fallen,zurückfallen,Prefix,,to fall back,nachlassen,aufholen
+fallen,überfallen,Prefix,,"to attack, ambush",angreifen,schützen
+fassen,fassen,Base,12,"to grasp, to seize",ergreifen,loslassen
+fassen,abfassen,Prefix,,"to draft, compose",verfassen,—
+fassen,anfassen,Prefix,,to touch,berühren,loslassen
+fassen,auffassen,Prefix,,"to understand, interpret",verstehen,missverstehen
+fassen,befassen,Prefix,,to deal with,beschäftigen,vernachlässigen
+fassen,einfassen,Prefix,,"to border, frame",umrahmen,—
+fassen,erfassen,Prefix,,to grasp; to record,begreifen,verfehlen
+fassen,hineinfassen,Prefix,,to reach in,hineingreifen,herausziehen
+fassen,hinfassen,Prefix,,to touch (there),berühren,wegbleiben
+fassen,mitfassen,Prefix,,to lend a hand,mitanpacken,zuschauen
+fassen,umfassen,Prefix,,to encompass; to put an arm around,beinhalten,ausschließen
+fassen,verfassen,Prefix,,"to write, compose",schreiben,—
+fassen,zufassen,Prefix,,to take hold; to lend a hand,zupacken,loslassen
+finden,finden,Base,14,to find,entdecken,verlieren
+finden,abfinden,Prefix,,to compensate; (sich) to come to terms with,entschädigen,sich weigern
+finden,auffinden,Prefix,,"to find, locate",entdecken,verlieren
+finden,befinden,Prefix,,to be located,sich befinden,fehlen
+finden,durchfinden,Prefix,,to find one's way through,sich zurechtfinden,sich verirren
+finden,empfinden,Prefix,,to feel,fühlen,abstumpfen
+finden,erfinden,Prefix,,to invent,ersinnen,nachahmen
+finden,heimfinden,Prefix,,to find the way home,zurückfinden,sich verirren
+finden,herausfinden,Prefix,,to find out,ermitteln,übersehen
+finden,hinausfinden,Prefix,,to find the way out,den Ausgang finden,festsitzen
+finden,hineinfinden,Prefix,,to get into (sich hineinfinden),sich einleben,sich verirren
+finden,stattfinden,Prefix,,to take place,ablaufen,ausfallen
+finden,vorfinden,Prefix,,to find (on arrival),antreffen,vermissen
+finden,zurechtfinden,Prefix,,to find one's way around,sich orientieren,sich verirren
+finden,zurückfinden,Prefix,,to find one's way back,heimfinden,sich verirren
+fließen,fließen,Base,13,to flow,strömen,stocken
+fließen,abfließen,Prefix,,to drain away,ablaufen,zufließen
+fließen,ausfließen,Prefix,,to flow out,auslaufen,einfließen
+fließen,dahinfließen,Prefix,,to flow along,dahinströmen,stocken
+fließen,einfließen,Prefix,,to flow in; to be incorporated,hineinströmen,ausfließen
+fließen,herausfließen,Prefix,,to flow out,auslaufen,hineinfließen
+fließen,hineinfließen,Prefix,,to flow in,einströmen,herausfließen
+fließen,hinunterfließen,Prefix,,to flow down,abfließen,hinauffließen
+fließen,ineinanderfließen,Prefix,,to merge,verschmelzen,sich trennen
+fließen,umfließen,Prefix,,to flow around,umströmen,—
+fließen,verfließen,Prefix,,to elapse (time),vergehen,—
+fließen,zerfließen,Prefix,,"to melt, dissolve",schmelzen,erstarren
+fließen,zufließen,Prefix,,to flow to,zuströmen,abfließen
+fließen,zusammenfließen,Prefix,,to merge,sich vereinigen,sich teilen
+folgen,folgen,Base,5,to follow; to obey,nachgehen,vorangehen
+folgen,aufeinanderfolgen,Prefix,,to follow each other,sich anschließen,—
+folgen,befolgen,Prefix,,to follow (rules),einhalten,missachten
+folgen,erfolgen,Prefix,,"to occur, take place",geschehen,ausbleiben
+folgen,nachfolgen,Prefix,,to succeed,nachrücken,vorangehen
+folgen,verfolgen,Prefix,,to pursue,jagen,fliehen
+folgern,folgern,Base,1,"to infer, to conclude",schließen,vermuten
+folgern,schlussfolgern,Prefix,,to conclude,folgern,annehmen
+fordern,fordern,Base,8,to demand,verlangen,anbieten
+fordern,abfordern,Prefix,,to demand from,verlangen,schenken
+fordern,anfordern,Prefix,,"to request, order",bestellen,stornieren
+fordern,einfordern,Prefix,,to demand,verlangen,erlassen
+fordern,erfordern,Prefix,,to require,verlangen,erübrigen
+fordern,herausfordern,Prefix,,to challenge,provozieren,nachgeben
+fordern,unterfordern,Prefix,,to underchallenge,zu wenig verlangen,überfordern
+fordern,zurückfordern,Prefix,,to demand back,zurückverlangen,überlassen
+fordern,überfordern,Prefix,,to overtax,überlasten,unterfordern
+fragen,fragen,Base,10,to ask,sich erkundigen,antworten
+fragen,abfragen,Prefix,,to quiz; to query,prüfen,—
+fragen,anfragen,Prefix,,to inquire,sich erkundigen,antworten
+fragen,ausfragen,Prefix,,to question closely,befragen,—
+fragen,befragen,Prefix,,"to interview, consult",interviewen,antworten
+fragen,durchfragen,Prefix,,to ask one's way,sich durchfragen,—
+fragen,erfragen,Prefix,,to ask for; to find out,in Erfahrung bringen,—
+fragen,herausfragen,Prefix,,to question out,erfragen,—
+fragen,hinterfragen,Prefix,,to question critically,anzweifeln,akzeptieren
+fragen,nachfragen,Prefix,,"to ask again, enquire",sich erkundigen,—
+fragen,rückfragen,Prefix,,to check back,nachfragen,—
+fördern,fördern,Base,1,to promote; to support,unterstützen,behindern
+fördern,befördern,Prefix,,to transport; to promote,transportieren,degradieren
+fühlen,fühlen,Base,4,to feel,empfinden,abstumpfen
+fühlen,einfühlen,Prefix,,to empathise,sich hineinversetzen,abstumpfen
+fühlen,herausfühlen,Prefix,,to sense,spüren,übersehen
+fühlen,hineinfühlen,Prefix,,to put oneself in,sich einfühlen,sich distanzieren
+fühlen,wohlfühlen,Prefix,,to feel well,sich geborgen fühlen,unwohl fühlen
+führen,führen,Base,26,to lead,leiten,folgen
+führen,abführen,Prefix,,to lead away; to pay (taxes),wegführen,herbringen
+führen,anführen,Prefix,,to lead; to cite; to fool,leiten,folgen
+führen,aufführen,Prefix,,to perform,darbieten,auflisten
+führen,ausführen,Prefix,,to carry out; to take out; to export,erledigen,unterlassen
+führen,durchführen,Prefix,,to carry out,vollziehen,abbrechen
+führen,einführen,Prefix,,to introduce; to import,einleiten,abschaffen
+führen,entführen,Prefix,,to kidnap,verschleppen,befreien
+führen,fortführen,Prefix,,to continue,weitermachen,beenden
+führen,heranführen,Prefix,,to lead up to,hinführen,wegführen
+führen,herausführen,Prefix,,to lead out,hinausleiten,hineinführen
+führen,herbeiführen,Prefix,,to bring about,bewirken,verhindern
+führen,herumführen,Prefix,,to show around,zeigen,—
+führen,hinaufführen,Prefix,,to lead up,hochleiten,hinunterführen
+führen,hineinführen,Prefix,,to lead in,hineinleiten,herausführen
+führen,hinführen,Prefix,,to lead to,geleiten,wegführen
+führen,hinunterführen,Prefix,,to lead down,hinableiten,hinaufführen
+führen,hinwegführen,Prefix,,to lead away,wegleiten,heranführen
+führen,hinüberführen,Prefix,,to lead across,überleiten,herüberführen
+führen,mitführen,Prefix,,to carry (with),dabeihaben,zurücklassen
+führen,verführen,Prefix,,to seduce; to tempt,locken,abschrecken
+führen,vorbeiführen,Prefix,,to lead past,vorbeigehen,hinführen
+führen,vorführen,Prefix,,to demonstrate; to show,demonstrieren,verbergen
+führen,weiterführen,Prefix,,to continue,fortsetzen,beenden
+führen,zuführen,Prefix,,to supply,liefern,entziehen
+führen,zurückführen,Prefix,,to trace back,herleiten,—
+führen,überführen,Prefix,,to convict; to transfer,transportieren,freisprechen
+füllen,füllen,Base,1,to fill,befüllen,leeren
+füllen,hineinfüllen,Prefix,,to fill in,einfüllen,herausnehmen
+geben,geben,Base,29,to give,reichen,nehmen
+geben,abgeben,Prefix,,to hand in; to give off,übergeben,behalten
