@@ -722,3 +722,14 @@ Entries from 2026-09-01 to 2026-10-24 were written on 2026-10-25. They follow th
 - 🔎 Learned synonyms and antonyms for lügen, die Wahrheit, vertrauen and aufmerksam.
 - 📚 Learned tidiness words: die Ordnung, sauber, aufräumen, ordentlich and die Vorbereitung.
 - 📚 Learned housing words: der Hausmeister, der Wohnungsgeber, die Anmeldung and sich kümmern.
+
+## 2026-12-02 Friendship vocabulary and verbs with prepositions
+
+- 🤝 Learned 110 class words on friendship, honesty, trust, relationships and neighbours today.
+- 🔗 Practised verbs with prepositions: verlassen auf, erinnern an, träumen von, beschweren über.
+- ✏️ Compared irregular comparison forms: gut, besser, am besten and viel, mehr, am meisten.
+- 🧠 Clarified Dativ prepositions mit, nach, von; sich erinnern an takes Akkusativ.
+- 📖 Drafted five friendship answers for exercise 5.1 to speak in the 5.2 video karaoke.
+- 📄 Started a daily PDF of class words with synonyms and antonyms for U-Bahn reading.
+- 🃏 Practised with twelve flashcards on meanings, Perfekt forms and verb prepositions.
+- 📝 Noted all new words in a log for Friday's workbook check and Main Vocab build.
