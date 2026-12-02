@@ -711,3 +711,14 @@ Entries from 2026-09-01 to 2026-10-24 were written on 2026-10-25. They follow th
 - 📈 Practised welch- and dies- in Nominativ and Akkusativ: welcher Wein, welchen Salat, welches Restaurant.
 - 📚 Learned new words: die Panne, der Seitenstreifen, nennen and einzig.
 - ✅ Corrected a sentence with morgen Abend, einen Deutschkurs and zum Volleyball kommen.
+
+## 2026-12-01 Genitiv, Perfekt and everyday words
+
+- 📚 Learned the Genitiv case: wessen? des Lehrers, der Frau, des Kindes, der Kinder.
+- 📚 Learned the Genitiv prepositions wegen, trotz, während and statt with example sentences.
+- 🧩 Practised the Perfekt with sein: ich bin gelaufen, ich bin geblieben.
+- 🔎 Learned that Nomen and Substantiv both mean noun.
+- 🗣️ Practised character words: ehrlich, zuverlässig, hilfsbereit, empathisch, intelligent and humorvoll.
+- 🔎 Learned synonyms and antonyms for lügen, die Wahrheit, vertrauen and aufmerksam.
+- 📚 Learned tidiness words: die Ordnung, sauber, aufräumen, ordentlich and die Vorbereitung.
+- 📚 Learned housing words: der Hausmeister, der Wohnungsgeber, die Anmeldung and sich kümmern.
