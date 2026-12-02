@@ -700,3 +700,14 @@ Entries from 2026-09-01 to 2026-10-24 were written on 2026-10-25. They follow th
 - 📚 Added verb and preposition pairs such as angewiesen auf, verzichten auf and süchtig nach.
 - ✅ Checked the update: every word appears once, with full rows and three examples.
 - 🎯 Wrote the full study routine for the B1.2 class chat.
+
+## 2026-11-30 Wiederholungstest A2.2 review
+
+- 📚 Reviewed the Wiederholungstest A2.2 with all 83 answers and the reason for each.
+- 🧩 Practised indirect questions with wann, wie viel and ob, with the verb at the end.
+- 🔎 Reviewed als for one past event and wenn for repeated events or conditions.
+- 🎯 Practised relative pronouns after mit, für and in, such as dem Restaurant and der Kamera.
+- 🗣️ Practised verbs with prepositions such as sich interessieren für, sich freuen auf and denken an.
+- 📈 Practised welch- and dies- in Nominativ and Akkusativ: welcher Wein, welchen Salat, welches Restaurant.
+- 📚 Learned new words: die Panne, der Seitenstreifen, nennen and einzig.
+- ✅ Corrected a sentence with morgen Abend, einen Deutschkurs and zum Volleyball kommen.
