@@ -733,3 +733,14 @@ Entries from 2026-09-01 to 2026-10-24 were written on 2026-10-25. They follow th
 - 📄 Started a daily PDF of class words with synonyms and antonyms for U-Bahn reading.
 - 🃏 Practised with twelve flashcards on meanings, Perfekt forms and verb prepositions.
 - 📝 Noted all new words in a log for Friday's workbook check and Main Vocab build.
+
+## 2026-12-03 Beziehungen auf Distanz
+
+- 📖 Read the Lektion 1 article about relationships across cities, countries and continents.
+- 🗣️ Matched profiles of Cem, Kerstin and Suifah with the vocabulary they use.
+- ✍️ Filled the exercise 4.1 gaps with verbs like vertrauen, führen, gewöhnen and absagen.
+- 🔤 Collected the nouns Fernbeziehung, Entfernung, Überstunden and Unternehmen with plurals and articles.
+- 🧩 Studied the suffix -schaft and a list of 143 nouns from Freundschaft to Zweckgemeinschaft.
+- 🎧 Practised connectors weil, obwohl, trotz, während and seit with fresh example sentences.
+- 📄 Received a 3-page PDF with 178 entries for reading on the U-Bahn.
+- 🏠 Noted new words such as Witzchen, Würstchen, plötzlich and Abschlussprüfung for the Friday workbook update.
