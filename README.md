@@ -9,7 +9,7 @@ This repository records my progress in learning German. It holds four Excel work
 ## Files and folders
 
 - `csv` — CSV copies of every workbook sheet in UTF-8, for easy reading and search; sheets with more than 300 rows come in numbered parts of 300 rows for the GitHub table view.
-- `csv/Finance Related Vocab_Finance related Vocab.csv` — Career German terms for finance, accounting, SAP, office and interview words, with meanings, opposites and three examples per term.
+- `csv/Finance Related Vocab_Finance related Vocab Part 1.csv` and `Part 2.csv` — Career German terms for finance, accounting, SAP, office and interview words, with meanings, opposites and three examples per term.
 - `csv/German_Ready_Reckoner_<letter>.csv` — Class words from the Ready Reckoner workbook, one file per letter from A to Z, plus Ä, Ö and Ü.
 - `Finance Related Vocab.xlsx` — Career German workbook with finance, accounting, SAP, office and interview terms.
 - `German Grammar Rules.xlsx` — Grammar workbook with a table of contents and one sheet per topic, from articles, tenses, prepositions, connectors, adverbs and interjections to word endings, prefix verbs, reflexive verbs, homonyms, homophones and paronyms, and word sets for body parts, diseases, food, animals and plants.

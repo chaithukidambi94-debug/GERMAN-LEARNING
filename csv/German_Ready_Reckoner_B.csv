@@ -1,5 +1,6 @@
-,,,,,,Word,Meaning (EN)
+← Search,,,,,,Word,Meaning (EN)
 ,,,,,,das Baby,baby
+,,,,,,babysitten,to babysit
 ,,,,,,backen,to bake
 ,,,,,,die Bäckerei,bakery
 ,,,,,,das Bad,"bath, bathroom, swimming pool"
@@ -8,6 +9,7 @@
 ,,,,,,die Bahn,railway; train
 ,,,,,,der Bahnhof,train station
 ,,,,,,der Bahnsteig,(railway) platform
+,,,,,,die Baklawa,baklava
 ,,,,,,balancieren,to balance
 ,,,,,,bald,soon
 ,,,,,,der Ball,ball; formal dance
@@ -17,23 +19,34 @@
 ,,,,,,die Bar,bar (for drinks)
 ,,,,,,der Bart,beard
 ,,,,,,basteln,to do crafts
+,,,,,,der Bauer,farmer
+,,,,,,der Bauernhof,farm
 ,,,,,,der Baum,tree
+,,,,,,das Bäumchen,"little tree, sapling"
 ,,,,,,die Baustelle,"construction site, building site"
 ,,,,,,der Beamer,projector
 ,,,,,,bearbeiten,"to edit, to process, to work on"
 ,,,,,,bedanken,to thank
 ,,,,,,bedeuten,to mean
 ,,,,,,die Bedeutung,meaning; importance
+,,,,,,bedingt,"conditional, limited; bedingt durch = caused by"
+,,,,,,die Bedingung,"condition, requirement"
 ,,,,,,beeilen,sich beeilen = to hurry
 ,,,,,,beenden,"to end, to finish"
 ,,,,,,der Befehl,"command, order"
 ,,,,,,die Befehlsform,imperative (grammar term)
 ,,,,,,sich befinden,to be located
 ,,,,,,befreundet,"friends, befriended"
+,,,,,,begegnen,"to meet, to run into"
+,,,,,,begeistern,"to thrill, to inspire, to delight"
 ,,,,,,begeistert,"thrilled, enthusiastic"
 ,,,,,,die Begleitperson,"companion, accompanying person"
 ,,,,,,begreifen,"to grasp, understand"
+,,,,,,begrüßen,"to greet, to welcome"
+,,,,,,die Begrüßung,"greeting, welcome"
+,,,,,,beibringen,to teach (someone something)
 ,,,,,,beide,both
+,,,,,,die Beilage,side dish
 ,,,,,,beim,at the; while (doing something)
 ,,,,,,das Bein,leg
 ,,,,,,beinahe,almost
@@ -41,23 +54,29 @@
 ,,,,,,beißen,to bite
 ,,,,,,der Beistand,"support, assistance"
 ,,,,,,beitreten,to join
+,,,,,,bei uns,"at our place, with us"
+,,,,,,bekannt,"known, well-known"
 ,,,,,,der/die Bekannte,acquaintance
 ,,,,,,bekloppt,"crazy, nuts"
 ,,,,,,bekommen,"to get, to receive"
 ,,,,,,belasten,to burden; to debit
 ,,,,,,beliebt,"popular, well-liked"
 ,,,,,,bemerken,to notice
+,,,,,,die Benachrichtigung,"notification, notice"
 ,,,,,,benutzen,to use
 ,,,,,,bequem,comfortable
+,,,,,,die Beratung,"advice, consultation"
 ,,,,,,bereits,already
 ,,,,,,bereuen,to regret
 ,,,,,,der Berg,mountain; hill
 ,,,,,,bergen,to rescue; to harbour (risks)
+,,,,,,die Berge (Pl.),mountains
 ,,,,,,berichten,to report
 ,,,,,,bersten,"to burst, to crack open"
 ,,,,,,der Beruf,"profession, occupation"
 ,,,,,,berühmt,famous
 ,,,,,,die Berühmtheit,fame; celebrity (famous person)
+,,,,,,beschäftigt,busy
 ,,,,,,der/die Beschäftigte,employee (employed person)
 ,,,,,,der Bescheid,"notice, information"
 ,,,,,,Bescheid geben,to let someone know
@@ -69,36 +88,54 @@
 ,,,,,,besichtigen,"to tour, to look around"
 ,,,,,,die Besichtigung,"viewing, tour, sightseeing visit"
 ,,,,,,der Besichtigungstermin,viewing appointment
+,,,,,,besitzen,"to own, to possess"
+,,,,,,besondere,"special, particular"
 ,,,,,,besonders,especially; very
 ,,,,,,besprechen,"to discuss, to talk over"
 ,,,,,,die Besprechung,"meeting, discussion"
 ,,,,,,der Besprechungsraum,meeting room
 ,,,,,,besser,better
 ,,,,,,bestätigen,to confirm
+,,,,,,das Beste,the best
 ,,,,,,das Besteck,cutlery
 ,,,,,,bestehen,to pass (exam); to exist
 ,,,,,,bestellen,to order
 ,,,,,,die Bestellung,order
 ,,,,,,bestimmt,"certain, definite; surely"
+,,,,,,der Besuch,visit
 ,,,,,,besuchen,"to visit, attend"
+,,,,,,der Besucher,visitor
+,,,,,,beten,to pray
 ,,,,,,der Betreff,subject (line)
 ,,,,,,betreuen,to look after; to supervise
+,,,,,,die Betreuung,"care, supervision, childcare"
+,,,,,,der Betrieb,"business, company, plant"
 ,,,,,,das Bett,bed
 ,,,,,,bewegen,to move
 ,,,,,,die Bewegung,movement; exercise
 ,,,,,,bewölkt,"cloudy, overcast"
+,,,,,,bewusst,"conscious, aware"
 ,,,,,,bewusstlos,unconscious
 ,,,,,,bezahlen,to pay
 ,,,,,,die Beziehung,relationship
+,,,,,,die Beziehungssache,relationship matter; matter of connections
+,,,,,,das Bezugswort,antecedent (word a relative pronoun refers to)
 ,,,,,,die Bibliothek,library
 ,,,,,,die Biene,bee
 ,,,,,,das Bier,beer
+,,,,,,bieten,to offer
 ,,,,,,das Bild,"picture, image, painting"
 ,,,,,,die Bildauflösung,image / screen resolution
 ,,,,,,bilden,"to form, to build, to create"
+,,,,,,die Bildleiste,picture strip (helper strip with pictures)
 ,,,,,,die Billiarde,quadrillion (a 1 with 15 zeros)
 ,,,,,,billig,cheap
 ,,,,,,Bio.,billion (10^12)
+,,,,,,der Biobauernhof,organic farm
+,,,,,,der Biomarkt,"organic shop, organic market"
+,,,,,,das Bioprodukt,organic product
+,,,,,,der Bio-Snack,organic snack
+,,,,,,das Birchermüesli,Bircher muesli
 ,,,,,,bis,"until, up to"
 ,,,,,,bis jetzt,"until now, so far"
 ,,,,,,bis zu,up to
@@ -111,38 +148,54 @@
 ,,,,,,der Blogeintrag,"blog entry, blog post"
 ,,,,,,blond,blond
 ,,,,,,bloß,"just, merely"
+,,,,,,das Blümchen,little flower
 ,,,,,,die Blume,flower
+,,,,,,der Blumenkübel,"flower tub, planter"
+,,,,,,das Blut,blood
 ,,,,,,bluten,to bleed
 ,,,,,,der Bluttest,blood test
 ,,,,,,BMW,"BMW (German car maker, Bayerische Motoren Werke)"
 ,,,,,,der Boden,"floor, ground; soil"
+,,,,,,der Bodensee,Lake Constance
+,,,,,,die Bohrmaschine,drill (power drill)
 ,,,,,,das Bonbon,"candy, sweet, toffee"
 ,,,,,,das Boot,boat
 ,,,,,,die Bootsfahrt,boat trip
 ,,,,,,böse,angry; mean
 ,,,,,,bouldern,to boulder (rock climbing)
 ,,,,,,das Bouldern,bouldering
+,,,,,,die Boulette,"meatball, meat patty"
 ,,,,,,der Brand,"fire, blaze"
+,,,,,,die Bratwurst,fried sausage
 ,,,,,,brauchen,to need
 ,,,,,,braun,brown
 ,,,,,,braune Augen,brown eyes
+,,,,,,die Braut,bride
+,,,,,,der Bräutigam,groom
+,,,,,,das Brautpaar,"bridal couple, bride and groom"
 ,,,,,,brechen,to break
 ,,,,,,brennen,"to burn, to be on fire"
 ,,,,,,das Brettspiel,board game
 ,,,,,,der Brief,letter
 ,,,,,,die Briefmarke,postage stamp
 ,,,,,,bringen,"to bring, to take (someone somewhere)"
+,,,,,,die Broschüre,brochure
 ,,,,,,das Brot,bread
+,,,,,,das Brötchen,bread roll
 ,,,,,,der Bruch,"break, fracture; fraction"
 ,,,,,,die Brücke,bridge
 ,,,,,,die Brust,"chest, breast"
 ,,,,,,das Bruttoinlandsprodukt (BIP),gross domestic product (GDP)
 ,,,,,,das Buch,book
+,,,,,,die Buchautorin,book author (female)
 ,,,,,,das Bücherregal,bookshelf
 ,,,,,,der Buchhalter,bookkeeper / accountant
 ,,,,,,die Buchhalterin,bookkeeper (female)
 ,,,,,,die Buchhandlung,bookshop
+,,,,,,der Buchladen,bookshop
+,,,,,,die Buchmesse,book fair
 ,,,,,,buchstabieren,to spell (out)
+,,,,,,das Buffet,buffet
 ,,,,,,bügeln,to iron
 ,,,,,,die Bühne,stage
 ,,,,,,bunt,"colourful, multicoloured"
@@ -151,42 +204,3 @@
 ,,,,,,der Bus,bus
 ,,,,,,die Bushaltestelle,bus stop
 ,,,,,,die Busverbindung,bus connection
-,,,,,,die Baklawa,baklava
-,,,,,,der Bauer,farmer
-,,,,,,die Beilage,side dish
-,,,,,,bei uns,"at our place, with us"
-,,,,,,bekannt,"known, well-known"
-,,,,,,beschäftigt,busy
-,,,,,,das Beste,the best
-,,,,,,der Besuch,visit
-,,,,,,der Betrieb,"business, company, plant"
-,,,,,,bewusst,"conscious, aware"
-,,,,,,das Bezugswort,antecedent (word a relative pronoun refers to)
-,,,,,,bieten,to offer
-,,,,,,der Biobauernhof,organic farm
-,,,,,,der Biomarkt,"organic shop, organic market"
-,,,,,,der Bio-Snack,organic snack
-,,,,,,das Birchermüesli,Bircher muesli
-,,,,,,der Blumenkübel,"flower tub, planter"
-,,,,,,das Blut,blood
-,,,,,,die Boulette,"meatball, meat patty"
-,,,,,,die Bratwurst,fried sausage
-,,,,,,das Bäumchen,"little tree, sapling"
-,,,,,,begegnen,"to meet, to run into"
-,,,,,,begeistern,"to thrill, to inspire, to delight"
-,,,,,,begrüßen,"to greet, to welcome"
-,,,,,,die Begrüßung,"greeting, welcome"
-,,,,,,beibringen,to teach (someone something)
-,,,,,,die Beratung,"advice, consultation"
-,,,,,,der Besucher,visitor
-,,,,,,beten,to pray
-,,,,,,die Bildleiste,picture strip (helper strip with pictures)
-,,,,,,das Bioprodukt,organic product
-,,,,,,das Blümchen,little flower
-,,,,,,der Bodensee,Lake Constance
-,,,,,,der Bräutigam,groom
-,,,,,,das Brautpaar,"bridal couple, bride and groom"
-,,,,,,die Broschüre,brochure
-,,,,,,das Brötchen,bread roll
-,,,,,,der Buchladen,bookshop
-,,,,,,das Buffet,buffet

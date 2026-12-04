@@ -17,85 +17,86 @@ Click a sheet name to jump to it.,,
 11,xxxxx weise,Adverbs ending in -weise
 12,xxxxx tät,Nouns ending in -tät
 13,XXXXX ung,Nouns ending in -ung
-14,XXXXX los (Adj),"Adjectives ending in -los (without ...), with base nouns"
-15,XXXXX bar (Adj),"Adjectives ending in -bar (verb + bar, un- forms, noun/adj + bar)"
-16,xxxx falls,"Words built on -fall / -falls (adverbs, nouns, verbs)"
+14,-schaft,"Nouns ending in -schaft, with meaning, synonym, antonym and examples"
+15,XXXXX los (Adj),"Adjectives ending in -los (without ...), with base nouns"
+16,XXXXX bar (Adj),"Adjectives ending in -bar (verb + bar, un- forms, noun/adj + bar)"
+17,xxxx falls,"Words built on -fall / -falls (adverbs, nouns, verbs)"
 "3. Question, Function & Linking Words",,
-17,W frage T Worten,W-question words with usage and examples
-18,Pronominal Adverb,Pronominal adverbs (da-/wo- + preposition)
-19,Prepositions,Prepositions and their cases
-20,Conjunctions,"Conjunctions (und, oder, weil, dass ...) with type, word order and examples"
-21,Adverbs,"Adverbs: noch / weder … noch patterns, plus a full list by type with examples and notes"
-22,XXXXX mal (Adv),"Words with -mal / mal (einmal, mal as particle, Mal as noun)"
-23,Modal Particles,"Modal particles (doch, mal, ...) and what they add"
-24,Interjektions,"Interjections (ach, oh, na ...) with type, meaning, examples and notes"
-25,Fokus Partikkel,"Focus particles (auch, nur, sogar, ...)"
-26,Adjectives,Adjectives (empty placeholder)
-27,Degrees,Degrees of comparison (empty placeholder)
+18,W frage T Worten,W-question words with usage and examples
+19,Pronominal Adverb,Pronominal adverbs (da-/wo- + preposition)
+20,Prepositions,Prepositions and their cases
+21,Conjunctions,"Conjunctions (und, oder, weil, dass ...) with type, word order and examples"
+22,Adverbs,"Adverbs: noch / weder … noch patterns, plus a full list by type with examples and notes"
+23,XXXXX mal (Adv),"Words with -mal / mal (einmal, mal as particle, Mal as noun)"
+24,Modal Particles,"Modal particles (doch, mal, ...) and what they add"
+25,Interjektions,"Interjections (ach, oh, na ...) with type, meaning, examples and notes"
+26,Fokus Partikkel,"Focus particles (auch, nur, sogar, ...)"
+27,Adjectives,Adjectives (empty placeholder)
+28,Degrees,Degrees of comparison (empty placeholder)
 "4. Confusable Words: Homonyms, Homophones & More",,
-28,Homonyme,"Homonyms: same spelling, different meaning (die Bank), with examples"
-29,Homophone,"Homophones: same sound, different spelling (das / dass), with examples"
-30,Homograph,"Homographs: same spelling, different stress and meaning (ˈübersetzen / überˈsetzen)"
-31,Paronyme,"Paronyms: look-alike words that are easily confused (sitzen / setzen), with examples"
+29,Homonyme,"Homonyms: same spelling, different meaning (die Bank), with examples"
+30,Homophone,"Homophones: same sound, different spelling (das / dass), with examples"
+31,Homograph,"Homographs: same spelling, different stress and meaning (ˈübersetzen / überˈsetzen)"
+32,Paronyme,"Paronyms: look-alike words that are easily confused (sitzen / setzen), with examples"
 5. Verbs: Core Grammar,,
-32,Hilfs + Tenses,Auxiliary verbs and tense conjugation tables
-33,Tenses,Tenses (empty placeholder)
-34,Regelma(ss)iges,Regular verbs
-35,Unregelma(ss)iges,Irregular verbs and patterns
-36,Trenn vs Untrennbar,Separable vs inseparable verbs
-37,Reflexive Verben,"Reflexive verbs (sich ...) with case/preposition, tenses, examples and notes"
-38,Conjugated Verbs,"Verbs grouped by how they combine with an infinitive (e.g. ohne zu), with meanings and examples"
-39,Weitere Verben Konjugation,"More verbs with Präsens, Präteritum, Perfekt, meaning, synonym and antonym (state, motion, weather, dative verbs)"
-40,Feste Präpositionen,"Verbs, adjectives and nouns with fixed prepositions: case, question word, da-form, meaning, synonym, antonym"
-41,Verb-Noun Konjugation,Verb-to-noun patterns with plurals and examples
-42,Developed Verbs,Base verbs and the verbs developed from them
+33,Hilfs + Tenses,Auxiliary verbs and tense conjugation tables
+34,Tenses,Tenses (empty placeholder)
+35,Regelma(ss)iges,Regular verbs
+36,Unregelma(ss)iges,Irregular verbs and patterns
+37,Trenn vs Untrennbar,Separable vs inseparable verbs
+38,Reflexive Verben,"Reflexive verbs (sich ...) with case/preposition, tenses, examples and notes"
+39,Conjugated Verbs,"Verbs grouped by how they combine with an infinitive (e.g. ohne zu), with meanings and examples"
+40,Weitere Verben Konjugation,"More verbs with Präsens, Präteritum, Perfekt, meaning, synonym and antonym (state, motion, weather, dative verbs)"
+41,Feste Präpositionen,"Verbs, adjectives and nouns with fixed prepositions: case, question word, da-form, meaning, synonym, antonym"
+42,Verb-Noun Konjugation,Verb-to-noun patterns with plurals and examples
+43,Developed Verbs,Base verbs and the verbs developed from them
 6. Inseparable & Mixed Prefix Verbs,,
-43,be XXXXX,Verbs with be-
-44,ent XXXXXX,Verbs with ent-
-45,er XXXXXXX,Verbs with er-
-46,ge XXXXXXX,Verbs with ge-
-47,ver XXXXX,Verbs with ver-
-48,zer XXXX,Verbs with zer-
-49,miss XXX EMPXXX,Verbs with miss- and emp-
-50,Hinter XXXXX,Verbs with hinter-
-51,voll XXX,Verbs with voll-
-52,Uber XXXX,Verbs with über-
-53,Unter XXXX,Verbs with unter-
-54,um XXXX,Verbs with um- (separable or inseparable)
-55,DurchXXXX,Verbs with durch- (separable or inseparable)
-56,Wider Weider XXXX,Verbs with wider- / wieder-
+44,be XXXXX,Verbs with be-
+45,ent XXXXXX,Verbs with ent-
+46,er XXXXXXX,Verbs with er-
+47,ge XXXXXXX,Verbs with ge-
+48,ver XXXXX,Verbs with ver-
+49,zer XXXX,Verbs with zer-
+50,miss XXX EMPXXX,Verbs with miss- and emp-
+51,Hinter XXXXX,Verbs with hinter-
+52,voll XXX,Verbs with voll-
+53,Uber XXXX,Verbs with über-
+54,Unter XXXX,Verbs with unter-
+55,um XXXX,Verbs with um- (separable or inseparable)
+56,DurchXXXX,Verbs with durch- (separable or inseparable)
+57,Wider Weider XXXX,Verbs with wider- / wieder-
 7. Separable Prefix Verbs,,
-57,ab XXXX,Verbs with ab-
-58,an XXXX,Verbs with an-
-59,auf XXXX,Verbs with auf-
-60,aus XXXX,Verbs with aus-
-61,bei XXXX,Verbs with bei-
-62,ein XXXX,Verbs with ein-
-63,mit XXXX,Verbs with mit-
-64,nach XXXX,Verbs with nach-
-65,vor XXXX,Verbs with vor-
-66,zu XXXX,Verbs with zu-
-67,weg XXXX,Verbs with weg-
-68,zurück XXXX,Verbs with zurück-
-69,fest XXXX,Verbs with fest-
-70,her XXXX,Verbs with her-
-71,hin XXXX,Verbs with hin-
-72,los XXXX,Verbs with los-
-73,fort XXXX,Verbs with fort-
-74,zusammen XXXX,Verbs with zusammen-
-75,heraus XXXX,Verbs with heraus-
-76,weiter XXXX,Verbs with weiter-
-77,Herum Herab XXXX,Verbs with herum- / herab-
-78,hoch XXXX,Verbs with hoch-
-79,neider XXXX,Verbs with nieder-
-80,herunter XXXX,Verbs with herunter-
-81,hinein hinaus XXXX,Verbs with hinein- / hinaus-
-82,vorbei XXXX,Verbs with vorbei-
-83,auseinander XXXX,Verbs with auseinander-
-84,entgegen XXXX,Verbs with entgegen-
-85,Hervor Heim XXXX,Verbs with hervor- / heim-
-86,Präfix Übersicht,"All 43 verb prefixes: type, meaning, number of listed prefix verbs, example verbs and sentence"
-87,Basisverben + Präfixverben,"All 145 base verbs and their 1378 prefix verbs: meaning, synonym, antonym, and prefix-verb count per base verb"
-88,Weitere Präfixverben,"139 additional prefix verbs (e.g. dazu-, hinauf-, frei-) with meaning, synonym and antonym"
+58,ab XXXX,Verbs with ab-
+59,an XXXX,Verbs with an-
+60,auf XXXX,Verbs with auf-
+61,aus XXXX,Verbs with aus-
+62,bei XXXX,Verbs with bei-
+63,ein XXXX,Verbs with ein-
+64,mit XXXX,Verbs with mit-
+65,nach XXXX,Verbs with nach-
+66,vor XXXX,Verbs with vor-
+67,zu XXXX,Verbs with zu-
+68,weg XXXX,Verbs with weg-
+69,zurück XXXX,Verbs with zurück-
+70,fest XXXX,Verbs with fest-
+71,her XXXX,Verbs with her-
+72,hin XXXX,Verbs with hin-
+73,los XXXX,Verbs with los-
+74,fort XXXX,Verbs with fort-
+75,zusammen XXXX,Verbs with zusammen-
+76,heraus XXXX,Verbs with heraus-
+77,weiter XXXX,Verbs with weiter-
+78,Herum Herab XXXX,Verbs with herum- / herab-
+79,hoch XXXX,Verbs with hoch-
+80,neider XXXX,Verbs with nieder-
+81,herunter XXXX,Verbs with herunter-
+82,hinein hinaus XXXX,Verbs with hinein- / hinaus-
+83,vorbei XXXX,Verbs with vorbei-
+84,auseinander XXXX,Verbs with auseinander-
+85,entgegen XXXX,Verbs with entgegen-
+86,Hervor Heim XXXX,Verbs with hervor- / heim-
+87,Präfix Übersicht,"All 43 verb prefixes: type, meaning, number of listed prefix verbs, example verbs and sentence"
+88,Basisverben + Präfixverben,"All 145 base verbs and their 1378 prefix verbs: meaning, synonym, antonym, and prefix-verb count per base verb"
+89,Weitere Präfixverben,"139 additional prefix verbs (e.g. dazu-, hinauf-, frei-) with meaning, synonym and antonym"
 8. Exceptions,,
-89,Exceptions,"Exceptions to the normal rules, with example sentences"
+90,Exceptions,"Exceptions to the normal rules, with example sentences"
