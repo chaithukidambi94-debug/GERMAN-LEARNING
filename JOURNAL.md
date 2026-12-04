@@ -744,3 +744,14 @@ Entries from 2026-09-01 to 2026-10-24 were written on 2026-10-25. They follow th
 - 🎧 Practised connectors weil, obwohl, trotz, während and seit with fresh example sentences.
 - 📄 Received a 3-page PDF with 178 entries for reading on the U-Bahn.
 - 🏠 Noted new words such as Witzchen, Würstchen, plötzlich and Abschlussprüfung for the Friday workbook update.
+
+## 2026-12-04 Week review, -schaft nouns and Genitiv prepositions
+
+- 📚 Collected all words from the week since 28 November into one Main Vocab file.
+- 🧮 The week file holds 662 rows, with every word kept for duplicate removal in Excel.
+- 🏛️ Practised -schaft nouns such as Gesellschaft, Wirtschaft, Wissenschaft and Mitgliedschaft, 148 collected in total.
+- ⚖️ Practised Genitiv prepositions wegen, statt, trotz and während, plus the question word wessen.
+- 💍 Added wedding and family words like Hochzeit, Bräutigam, Brautpaar, Tochter and Sohn.
+- 🌍 Covered place names Frankreich, Chile, Polen, Jena, Konstanz and Luzern.
+- 📝 Reviewed photo texts and typed words, including mobil, Semester and Auslandspraktikum.
+- 📤 Pushed all four workbooks and the updated CSV parts to the repository.
