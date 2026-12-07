@@ -759,3 +759,7 @@ Entries from 2026-09-01 to 2026-10-24 were written on 2026-10-25. They follow th
 ## 2026-12-05 Rest day
 - 😌 Saturday rest day with no class and no new words.
 - 📚 Main Vocab file with 662 week words ready for the next study day.
+
+## 2026-12-06 Rest day
+- 😌 Sunday rest day with no class and no new words.
+- 🔋 Rest day to recharge before the new week of B1.2 classes starts.
