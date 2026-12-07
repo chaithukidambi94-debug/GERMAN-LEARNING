@@ -763,3 +763,12 @@ Entries from 2026-09-01 to 2026-10-24 were written on 2026-10-25. They follow th
 ## 2026-12-06 Rest day
 - 😌 Sunday rest day with no class and no new words.
 - 🔋 Rest day to recharge before the new week of B1.2 classes starts.
+
+## 2026-12-07 Household words, moving words and Infinitiv mit zu
+- 🧩 Practised Infinitiv mit zu with zu rauchen, etwas Neues auszuprobieren and um Hilfe zu bitten.
+- 🏠 Learned household words: Schalter, Steckdose, Klingel, Glühbirne, Treppenhaus and Leiter.
+- 📦 Learned moving words Umzug, Einzug, Auszug and Aufzug with their meanings.
+- 🤝 Learned the verbs annehmen, ablehnen, bitten and the phrase einen Gefallen tun.
+- 👀 Added Blick, Augenblick, augenblicklich, aufpassen and vermuten to the word collection.
+- 🌾 Picked up Bauernhof, Ernte, Speise, schneien, blinken, wegwerfen, tragen and Einkaufstrolley.
+- 🖼️ Made today's JPEG with 31 class words for easy review.
