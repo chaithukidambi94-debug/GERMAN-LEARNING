@@ -755,3 +755,7 @@ Entries from 2026-09-01 to 2026-10-24 were written on 2026-10-25. They follow th
 - 🌍 Covered place names Frankreich, Chile, Polen, Jena, Konstanz and Luzern.
 - 📝 Reviewed photo texts and typed words, including mobil, Semester and Auslandspraktikum.
 - 📤 Pushed all four workbooks and the updated CSV parts to the repository.
+
+## 2026-12-05 Rest day
+- 😌 Saturday rest day with no class and no new words.
+- 📚 Main Vocab file with 662 week words ready for the next study day.
