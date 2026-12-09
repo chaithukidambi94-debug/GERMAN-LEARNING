@@ -772,3 +772,12 @@ Entries from 2026-09-01 to 2026-10-24 were written on 2026-10-25. They follow th
 - 👀 Added Blick, Augenblick, augenblicklich, aufpassen and vermuten to the word collection.
 - 🌾 Picked up Bauernhof, Ernte, Speise, schneien, blinken, wegwerfen, tragen and Einkaufstrolley.
 - 🖼️ Made today's JPEG with 31 class words for easy review.
+
+## 2026-12-08 Village community words, Infinitiv mit zu and food vocabulary
+- 🏘️ Learned village and community words: Dorf, Dorfbewohner, Verein, Gemeinschaftshaus, Mitfahrbank, Fahrdienst, Gewächshaus, Landwirtschaft.
+- 💬 Practised verbs and adverbs from the village text: wünschen, weiterhin, sorgen, verändern, vermitteln, ebenfalls.
+- 🚪 Learned Eingang, Ausgang and Ortsausgang, plus Pflege, Haushalt and Weiterbildung.
+- 📖 Practised Infinitiv mit zu in chapter 2, exercise 1.2, items 1 to 5.
+- 🥗 Learned food and kitchen words: herzhaft, knusprig, tiefgekühlt, haltbar, fett, mager, fettarm, Zutaten, Kühlschrank.
+- 🔍 Learned arm, Arm and reich, plus achten, Herkunft, Arbeitsbedingungen and Mitbewohner.
+- 🖼️ Reviewed the daily JPEG with 39 typed words, each with synonyms and antonyms.
