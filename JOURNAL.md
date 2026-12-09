@@ -781,3 +781,13 @@ Entries from 2026-09-01 to 2026-10-24 were written on 2026-10-25. They follow th
 - 🥗 Learned food and kitchen words: herzhaft, knusprig, tiefgekühlt, haltbar, fett, mager, fettarm, Zutaten, Kühlschrank.
 - 🔍 Learned arm, Arm and reich, plus achten, Herkunft, Arbeitsbedingungen and Mitbewohner.
 - 🖼️ Reviewed the daily JPEG with 39 typed words, each with synonyms and antonyms.
+
+## 2026-12-09 Adjective endings, obwohl clauses and healthy eating words
+- 📚 Added English meanings for all 63 entries of the word list on page 43.
+- 🎨 Studied adjective endings after definite, indefinite and no article in chapter 3, page 53.
+- 🔴 Built a colour-coded Excel table of adjective endings by case, gender and plural.
+- ⚖️ Practised Nebensätze mit obwohl in exercises c, 5.2 and 5.3, verb at the end.
+- 🔗 Learned obwohl and trotzdem as concessive connectors with different verb positions.
+- 🍽️ Learned eating words: Ernährung, Mahlzeit, Porridge, Champignon, Lauch, Frühlingszwiebel, Ofen, backen, weich, satt, verzichten.
+- 🧠 Learned Gedächtnis, Vermutung, Ursache, Ursprung, Fitnessstudio, Auswahl, verschieden and Mitarbeitende in class.
+- 🖼️ Reviewed the daily JPEG with 21 words, each with synonyms and antonyms.
