@@ -791,3 +791,11 @@ Entries from 2026-09-01 to 2026-10-24 were written on 2026-10-25. They follow th
 - 🍽️ Learned eating words: Ernährung, Mahlzeit, Porridge, Champignon, Lauch, Frühlingszwiebel, Ofen, backen, weich, satt, verzichten.
 - 🧠 Learned Gedächtnis, Vermutung, Ursache, Ursprung, Fitnessstudio, Auswahl, verschieden and Mitarbeitende in class.
 - 🖼️ Reviewed the daily JPEG with 21 words, each with synonyms and antonyms.
+
+## 2026-12-10 Chapter 2 words and vocabulary workbooks
+- 📚 Reviewed Chapter 2 pages on Tauschring, Infinitiv mit zu and giving an opinion.
+- 📝 Typed 92 class words with meanings, examples and forms across the week.
+- 🧾 Collected 142 class words for the Ready Reckoner and 35 finance words.
+- 📊 Created the Main Vocab workbook with 643 rows covering 7 to 10 December.
+- 🔁 Practised unpersönliche Verben with a list of 549 expressions, sorted by type.
+- 🧩 Worked through exercises 7.3 and 7.4 and the Chapter 2 quiz form.
