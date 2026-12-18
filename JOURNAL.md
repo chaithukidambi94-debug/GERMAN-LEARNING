@@ -827,3 +827,13 @@ Entries from 2026-09-01 to 2026-10-24 were written on 2026-10-25. They follow th
 - 🧬 Learned N-Deklination: masculine nouns take -n or -en in every case except Nominativ Singular.
 - 👥 Collected N-Deklination groups: people, nationalities, animals, plus Genitiv -ns words like Name and Gedanke.
 - ➖ Checked that der Arzt, Chef, Lehrer and Hund follow the normal masculine pattern.
+
+## 2026-12-16 Kapitel 4 and Kapitel 5 word lists, and verbs with objects
+- 🌍 Added meanings for 63 words from Kapitel 4, Wir und unsere Umwelt.
+- 🌱 Learned garden and climate words: Acker, Beet, ernten, Gletscher, Lawine, Stromausfall, Bürgermeister.
+- 🔗 Collected 70 verbs in four object patterns: none, Akkusativ, Dativ and two objects.
+- 📊 Built an Excel table of 70 verbs with object patterns, tenses, synonyms and examples.
+- 🎲 Added meanings for 61 words from Kapitel 5: Elektriker, Störung, Überstunden, Würfel, Insel.
+- 💼 Learned job words: zuständig sein für, beheben, kontrollieren, Vorteil, Nachteil, Arbeitsbedingungen, Verantwortung.
+- 📄 Created a 3-page PDF with 111 words from Kapitel 5 and the handwritten lists.
+- 🐘 Met N-Deklination nouns in the list: Elefant, Bär, Hase, Löwe, Affe, Fotograf, Polizist, Türke, Grieche.
