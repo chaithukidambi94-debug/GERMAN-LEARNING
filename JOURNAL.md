@@ -799,3 +799,12 @@ Entries from 2026-09-01 to 2026-10-24 were written on 2026-10-25. They follow th
 - 📊 Created the Main Vocab workbook with 643 rows covering 7 to 10 December.
 - 🔁 Practised unpersönliche Verben with a list of 549 expressions, sorted by type.
 - 🧩 Worked through exercises 7.3 and 7.4 and the Chapter 2 quiz form.
+
+## 2026-12-11 Rest day
+- 😌 Rest day with no class and no new words.
+
+## 2026-12-12 Rest day
+- 😌 Rest day with no class and no new words.
+
+## 2026-12-13 Rest day
+- 😌 Rest day with no class and no new words.
