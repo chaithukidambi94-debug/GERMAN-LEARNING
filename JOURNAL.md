@@ -817,3 +817,13 @@ Entries from 2026-09-01 to 2026-10-24 were written on 2026-10-25. They follow th
 - ❄️ Learned winter holiday words: Schneekanone, Wellnessbereich, Bauarbeiten, stattfinden, Gewitter, Altstadt, besichtigen, Winterurlaub.
 - 🌡️ Learned climate words: Klimawandel, Hitze, Temperatur, Tourismus, Wirtschaft, plus trotzdem and sofort.
 - 📝 Added 13 handwritten words from page 71 with meanings: geschneit, erleben, gestiegen, gab, schlimm.
+
+## 2026-12-15 Healthy eating text, adjectives without article and N-Deklination
+- 🥗 Read the article Warum gesunde Ernährung nicht immer einfach ist and checked six statements.
+- 🎨 Practised adjective endings without article in 12 gap sentences, such as Frisches, Praktischer, frischem.
+- 🧮 Learned endings without article: Nominativ -er, -e, -es, -e and Dativ -em, -er, -em, -en.
+- ⚖️ Practised obwohl-Sätze with the verb at the end, such as sich vegan ernähren möchte.
+- 📚 Added 18 handwritten words: Essverhalten, Lebensstil, achten auf, verzichten auf, sich ärgern über, häufig.
+- 🧬 Learned N-Deklination: masculine nouns take -n or -en in every case except Nominativ Singular.
+- 👥 Collected N-Deklination groups: people, nationalities, animals, plus Genitiv -ns words like Name and Gedanke.
+- ➖ Checked that der Arzt, Chef, Lehrer and Hund follow the normal masculine pattern.
