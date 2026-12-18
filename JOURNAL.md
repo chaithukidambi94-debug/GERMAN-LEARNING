@@ -808,3 +808,12 @@ Entries from 2026-09-01 to 2026-10-24 were written on 2026-10-25. They follow th
 
 ## 2026-12-13 Rest day
 - 😌 Rest day with no class and no new words.
+
+## 2026-12-14 Wenn-Sätze with Konjunktiv II and winter holiday words
+- 🔀 Learned real wenn-Sätze with present tense in both parts (nehme ich die U-Bahn).
+- 💭 Learned unreal wenn-Sätze with Konjunktiv II: hätte, wäre, or Infinitiv plus würde at the end.
+- 🧭 Practised word order: wenn-clause first means the main clause starts with the verb.
+- ✏️ Worked through exercises 5.1 to 5.3 on pages 70 and 71 with reasons.
+- ❄️ Learned winter holiday words: Schneekanone, Wellnessbereich, Bauarbeiten, stattfinden, Gewitter, Altstadt, besichtigen, Winterurlaub.
+- 🌡️ Learned climate words: Klimawandel, Hitze, Temperatur, Tourismus, Wirtschaft, plus trotzdem and sofort.
+- 📝 Added 13 handwritten words from page 71 with meanings: geschneit, erleben, gestiegen, gab, schlimm.
