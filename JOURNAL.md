@@ -837,3 +837,13 @@ Entries from 2026-09-01 to 2026-10-24 were written on 2026-10-25. They follow th
 - 💼 Learned job words: zuständig sein für, beheben, kontrollieren, Vorteil, Nachteil, Arbeitsbedingungen, Verantwortung.
 - 📄 Created a 3-page PDF with 111 words from Kapitel 5 and the handwritten lists.
 - 🐘 Met N-Deklination nouns in the list: Elefant, Bär, Hase, Löwe, Affe, Fotograf, Polizist, Türke, Grieche.
+
+## 2026-12-17 Ratschläge, hospital Passiv and Konjunktiv II quiz
+- 💡 Practised advice with sollte, könnte and müsste in exercise 5.2 on page 95.
+- 🙂 Practised reacting to tips on page 95 positively and negatively, with Wäre das eine Lösung?
+- 🎲 Worked through exercise 7.1 on page 96: Insel, Spieler, Spielzeug, aufgeben.
+- 🏥 Learned hospital words from Kapitel 6: Krankenhaus, Apotheke, Operationssaal, Labor, Verband, Spritze, impfen, untersuchen.
+- 🩺 Matched hospital actions with nouns: Fieber messen, Blut abnehmen, Lunge abhören, Verband anlegen.
+- 🔧 Learned Vorgangspassiv: wird or werden plus Partizip II, as in Autos werden repariert.
+- 🌍 Answered the Kapitel 4 quiz: wenn-Sätze and Konjunktiv II with hätte gern and würde gern.
+- 🌡️ Added climate and weather words: Gletscher, Überschwemmung, schmelzen, frieren, steigen, Wetterdienst, Folge, Schaden.
