@@ -857,3 +857,13 @@ Entries from 2026-09-01 to 2026-10-24 were written on 2026-10-25. They follow th
 - 💉 Learned hospital words: die Vollnarkose, impfen and das Labor.
 - 🗣️ Learned everyday words: der Sturm, reisen, lassen, futtern, jemand, jeweils, begleiten, vorbereiten.
 - 🔁 Reviewed the handwritten word lists with full meanings, including Hase, Bär, Affe, Überstunden and Seilbahnen.
+
+## 2026-12-19 Passiv with modal verbs and hospital words
+- 🏥 Learned Passiv with modal verbs: muss or darf plus Partizip II plus werden.
+- 📄 Worked through page 110, Regeln im Krankenhaus: Im Krankenhaus darf nicht geraucht werden.
+- 🔑 Learned hospital rule words: der Medikamentenschrank, abschließen, weitergeben, leise, miteinander.
+- 👛 Learned wallet and card words: Portemonnaie, Geldbeutel, Börse, Versicherungskarte, Krankenkassenkarte.
+- 📑 Learned document words: der Ausweis, der Überweisungsschein, die Unterlagen.
+- 🛁 Learned home words: der Haartrockner, der Föhn, der Hausschuh, der Bademantel.
+- 🎯 Learned ernst, ernsthaft and tatsächlich with meanings and example sentences.
+- 🔄 Practised lassen and sich lassen, and learned beauftragen and veranlassen with der Auftrag.
