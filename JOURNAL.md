@@ -847,3 +847,13 @@ Entries from 2026-09-01 to 2026-10-24 were written on 2026-10-25. They follow th
 - 🔧 Learned Vorgangspassiv: wird or werden plus Partizip II, as in Autos werden repariert.
 - 🌍 Answered the Kapitel 4 quiz: wenn-Sätze and Konjunktiv II with hätte gern and würde gern.
 - 🌡️ Added climate and weather words: Gletscher, Überschwemmung, schmelzen, frieren, steigen, Wetterdienst, Folge, Schaden.
+
+## 2026-12-18 Passiv Präsens and everyday words
+- 🔧 Learned Passiv Präsens: wird or werden plus Partizip II, as in Das Formular wird ausgefüllt.
+- 🏥 Practised exercise 2.1 with hospital sentences: Der Verband wird von dem Pfleger angelegt.
+- 🕵️ Learned when to use Passiv: the doer is unknown (Täter unbekannt) or uninteresting (Macher uninteressant).
+- ✍️ Practised adding the doer with von plus Dativ, as in von der Patientin.
+- 💼 Learned business words: eröffnen, überweisen, benachrichtigen, der Vertrag, mitteilen, innerhalb, per.
+- 💉 Learned hospital words: die Vollnarkose, impfen and das Labor.
+- 🗣️ Learned everyday words: der Sturm, reisen, lassen, futtern, jemand, jeweils, begleiten, vorbereiten.
+- 🔁 Reviewed the handwritten word lists with full meanings, including Hase, Bär, Affe, Überstunden and Seilbahnen.
