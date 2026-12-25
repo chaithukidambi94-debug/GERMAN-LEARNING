@@ -880,3 +880,9 @@ Entries from 2026-09-01 to 2026-10-24 were written on 2026-10-25. They follow th
 - 🏠 Learned everyday words: Heimatland, großzügig, gesamt, Verabredung, Gewohnheit, versorgen, Krankenhausaufenthalt.
 - 📰 Added meanings for 40 handwritten words from the Kapitel 7 Velovignette and Händel texts.
 - 🔢 Built an Excel workbook for reading numbers, ordinals, dates, times, percentages and statistics.
+
+## 2026-12-22 Überschrift and Ausstellung
+- 📰 Learned die Überschrift = heading, with examples, synonyms and antonyms.
+- 🔤 Learned the related words die Zwischenüberschrift and überschreiben.
+- 🖼️ Learned die Ausstellung = exhibition and issuing of a document, with examples.
+- 📄 Learned the related words ausstellen, der Aussteller and das Ausstellungsdatum.
