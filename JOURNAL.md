@@ -886,3 +886,6 @@ Entries from 2026-09-01 to 2026-10-24 were written on 2026-10-25. They follow th
 - 🔤 Learned the related words die Zwischenüberschrift and überschreiben.
 - 🖼️ Learned die Ausstellung = exhibition and issuing of a document, with examples.
 - 📄 Learned the related words ausstellen, der Aussteller and das Ausstellungsdatum.
+
+## 2026-12-23 Rest day
+- 😴 Rest day.
