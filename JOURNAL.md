@@ -867,3 +867,6 @@ Entries from 2026-09-01 to 2026-10-24 were written on 2026-10-25. They follow th
 - 🛁 Learned home words: der Haartrockner, der Föhn, der Hausschuh, der Bademantel.
 - 🎯 Learned ernst, ernsthaft and tatsächlich with meanings and example sentences.
 - 🔄 Practised lassen and sich lassen, and learned beauftragen and veranlassen with der Auftrag.
+
+## 2026-12-20 Rest day
+- 😴 Rest day.
