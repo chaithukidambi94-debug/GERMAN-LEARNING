@@ -870,3 +870,13 @@ Entries from 2026-09-01 to 2026-10-24 were written on 2026-10-25. They follow th
 
 ## 2026-12-20 Rest day
 - 😴 Rest day.
+
+## 2026-12-21 lassen, N-Deklination and reading numbers
+- 🧵 Learned everyday verbs: lehren, unterrichten, beibringen, unterstützen, nähen, bügeln, putzen and schießen.
+- 🏥 Practised lassen in exercises 6.2 and 6.3, such as Er lässt sich untersuchen.
+- 💼 Worked through the Kapitel 5 quiz and learned work words: Überstunden, Besprechung, Auftrag, Kasse, kündigen.
+- 🦁 Practised N-Deklination in the quiz: einen Hasen, dem Patienten, seinem Kunden.
+- 💡 Practised advice with Konjunktiv II: du solltest, du könntest and du müsstest.
+- 🏠 Learned everyday words: Heimatland, großzügig, gesamt, Verabredung, Gewohnheit, versorgen, Krankenhausaufenthalt.
+- 📰 Added meanings for 40 handwritten words from the Kapitel 7 Velovignette and Händel texts.
+- 🔢 Built an Excel workbook for reading numbers, ordinals, dates, times, percentages and statistics.
