@@ -892,3 +892,12 @@ Entries from 2026-09-01 to 2026-10-24 were written on 2026-10-25. They follow th
 
 ## 2026-12-24 Rest day
 - 😴 Rest day.
+
+## 2026-12-25 Präteritum forms, grammar revision and word sheets
+- 🖊️ Added meanings for 80 words from three handwritten lists, with Präteritum forms.
+- ⏳ Learned Präteritum forms: flog, schnitt, saßen, wartete, schwamm, verlor, traten and mochte.
+- 📖 Learned the words Leseprojekt, dorthin, verbessern, begrüßen, zustellen, dachtest and gingen.
+- 📑 Learned handwritten words: Eintritt, Gesetzesvorschlag, Klimaschutz, Geldstrafen, Versprechen, Kunsthalle and Dampf.
+- 📕 Built a 114-page grammar revision PDF covering the A2.1, A2.2 and B1.1 topics.
+- 💰 Prepared the Ready Reckoner and finance vocabulary lists with every word of the week.
+- 📊 Built a Main Vocab sheet with 122 words from the week's pages, quiz and lists.
